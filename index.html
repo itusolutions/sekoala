@@ -280,92 +280,118 @@
 <main id="main-content" class="w-full max-w-none mx-0 px-0 mt-24 sm:mt-32 lg:mt-36 mb-12 sm:mb-16 lg:mb-20">
 
 <!-- SECTION: Hero Banner -->
-<section class="relative w-full bg-slate-950 text-slate-100 rounded-3xl overflow-clip" id="top">
-  <!-- Parallax / Background Layer -->
-  <div 
-    id="parallax-hero-bg" 
-    class="relative w-full min-h-[90vh] bg-scroll md:bg-fixed bg-cover bg-center bg-no-repeat flex items-center justify-center p-4 md:p-10 transition-all duration-700" 
-    style="background-image: linear-gradient(to bottom right, rgba(15, 23, 42, 0.45), rgba(6, 182, 212, 0.15)), url('https://picsum.photos/1920/1080?technology');"
-  >
+<section class="relative w-full overflow-hidden bg-[#060B19] text-slate-100 rounded-3xl border border-white/10 shadow-2xl" id="top">
+  
+  <!-- Subtle Architectural Grid & Ambient Spotlight -->
+  <div id="parallax-hero-bg" class="relative w-full min-h-[88vh] flex items-center justify-center px-5 py-14 sm:px-10 lg:px-16">
     
-    <!-- Interactive Particles/Animation Canvas -->
-    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0"></canvas>
+    <!-- Fine Tech Grid Overlay -->
+    <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_50%,#000_60%,transparent_100%)]"></div>
+    
+    <!-- Soft Top-Left Ambient Glow -->
+    <div class="pointer-events-none absolute -top-24 -left-24 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 right-10 h-96 w-96 rounded-full bg-blue-600/10 blur-3xl"></div>
 
-    <!-- Glassmorphic Content Card (More translucent so parallax shows through) -->
-    <div class="scroll-anim opacity-100 visible relative z-10 w-full max-w-6xl mx-auto backdrop-blur-md bg-white/60 dark:bg-slate-900/55 border border-white/40 dark:border-cyan-400/30 rounded-3xl p-6 sm:p-8 md:p-12 shadow-2xl transition-all duration-300 hover:border-cyan-400/60" data-anim="middle-out">
-      
-      <div class="flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-14">
+    <!-- Interactive Particles/Animation Canvas -->
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-60"></canvas>
+
+    <!-- Main Container -->
+    <div class="scroll-anim relative z-10 w-full max-w-6xl mx-auto" data-anim="middle-out">
+      <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-12 lg:gap-10">
         
-        <!-- Left Column: Bio & Call to Actions -->
-        <div class="scroll-anim opacity-100 visible flex-1 text-left space-y-6" data-anim="fade-right" data-delay="100">
+        <!-- Left Column: Editorial Bio & Actions (7 Cols) -->
+        <div class="scroll-anim lg:col-span-7 text-left space-y-7" data-anim="fade-right" data-delay="100">
           
-          <!-- Availability Badge -->
-          <div class="scroll-anim opacity-100 visible inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs md:text-sm font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40 shadow-inner" data-anim="middle-in" data-delay="150">
-            <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+          <!-- Top Status & Location Bar -->
+          <div class="scroll-anim flex flex-wrap items-center gap-3" data-anim="middle-in" data-delay="150">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium tracking-wide bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+              </span>
+              Open to IT &amp; Technical Roles
             </span>
-            Actively Seeking IT &amp; Technical Opportunities
+
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-slate-400 bg-white/[0.03] border border-white/10">
+              <i class="fa-solid fa-location-dot text-cyan-400 text-[11px]"></i>
+              Polokwane, Limpopo
+            </span>
           </div>
 
-          <!-- Main Heading & Subtitle -->
-          <div class="space-y-3">
-            <h1 class="scroll-anim opacity-100 visible text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white tracking-tight leading-tight" data-anim="fade-down" data-delay="200">
-              Hi, I'm <span class="bg-gradient-to-r from-cyan-600 to-blue-600 dark:from-cyan-400 dark:to-blue-500 bg-clip-text text-transparent">Sekoala Bopape</span>
-            </h1>
-            
-            <p class="scroll-anim opacity-100 visible text-base md:text-lg text-slate-800 dark:text-slate-200 font-medium leading-relaxed" data-anim="fade-up" data-delay="300">
-              <span id="typed-text" class="text-cyan-700 dark:text-cyan-400 font-semibold"></span> <span class="text-cyan-500 font-bold">|</span> Cybersecurity &amp; Systems Hardening
-            </p>
-            
-            <p class="scroll-anim opacity-100 visible text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-600 dark:text-slate-300" data-anim="fade-up" data-delay="350">
+          <!-- Heading & Dynamic Role -->
+          <div class="space-y-4">
+            <p class="scroll-anim text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-cyan-400" data-anim="fade-up" data-delay="180">
               IT Technician &bull; Network Engineer &bull; Web Developer
             </p>
+
+            <h1 class="scroll-anim text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-[1.1]" data-anim="fade-down" data-delay="220">
+              Hi, I’m <span class="bg-gradient-to-r from-white via-cyan-100 to-cyan-400 bg-clip-text text-transparent">Sekoala Bopape</span>
+            </h1>
+            
+            <p class="scroll-anim text-base sm:text-lg text-slate-300 font-normal leading-relaxed max-w-2xl" data-anim="fade-up" data-delay="280">
+              Specializing in <span id="typed-text" class="text-cyan-400 font-medium"></span><span class="text-cyan-400 font-light animate-pulse">|</span> — building resilient infrastructure, hardened systems, and modern web applications.
+            </p>
           </div>
 
-          <!-- Contact / Context Pills -->
-          <div class="scroll-anim opacity-100 visible flex flex-wrap gap-2.5 pt-1" data-anim="fade-right" data-delay="400">
-            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs md:text-sm font-medium bg-white/70 dark:bg-slate-800/70 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/60 shadow-sm">
-              <i class="fa-solid fa-server text-cyan-500"></i> Server &amp; System Administration
+          <!-- Core Domain Specialties (Clean Minimal Tags) -->
+          <div class="scroll-anim flex flex-wrap gap-2.5" data-anim="fade-right" data-delay="350">
+            <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white/[0.03] text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-colors">
+              <i class="fa-solid fa-shield-halved text-cyan-400"></i> Cybersecurity &amp; Hardening
             </span>
-            
-            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs md:text-sm font-medium bg-white/70 dark:bg-slate-800/70 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/60 shadow-sm">
-              <i class="fa-solid fa-network-wired text-cyan-500"></i> LAN/WAN &amp; Hardware Support
+            <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white/[0.03] text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-colors">
+              <i class="fa-solid fa-server text-cyan-400"></i> Server &amp; Systems Admin
             </span>
-            
-            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs md:text-sm font-medium bg-white/70 dark:bg-slate-800/70 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/60 shadow-sm">
-              <i class="fa-solid fa-location-dot text-cyan-500"></i> Polokwane, Limpopo
+            <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white/[0.03] text-slate-300 border border-white/10 hover:border-cyan-500/40 transition-colors">
+              <i class="fa-solid fa-network-wired text-cyan-400"></i> LAN/WAN &amp; Hardware
             </span>
           </div>
 
-          <!-- Action Button Group -->
-          <div class="scroll-anim opacity-100 visible flex flex-wrap items-center gap-3.5 pt-2" data-anim="middle-in" data-delay="500">
-            <a href="https://drive.google.com/drive/folders/1v7imTkqH-aocHah8-mOYI3E2C10Btp9Y" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white bg-amber-600 hover:bg-amber-500 active:bg-amber-700 shadow-lg shadow-amber-600/20 transition-all duration-300 transform hover:-translate-y-0.5">
-              <i class="fas fa-download"></i> Download CV
-            </a>
-            
-            <a href="projects/index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white bg-cyan-600 hover:bg-cyan-500 active:bg-cyan-700 shadow-lg shadow-cyan-600/20 transition-all duration-300 transform hover:-translate-y-0.5">
+          <!-- Clear 1-2-3 Action Hierarchy -->
+          <div class="scroll-anim flex flex-wrap items-center gap-4 pt-2" data-anim="middle-in" data-delay="420">
+            <!-- Primary CTA -->
+            <a href="projects/index.html" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl text-sm font-semibold text-slate-950 bg-cyan-400 hover:bg-cyan-300 shadow-lg shadow-cyan-500/20 transition-all duration-200 hover:-translate-y-0.5">
               <i class="fas fa-briefcase"></i> View Projects
             </a>
 
-            <a href="contact/index.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-slate-800 dark:text-slate-100 bg-white/80 dark:bg-slate-800/80 hover:bg-white dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700 transition-all duration-300 transform hover:-translate-y-0.5">
-              <i class="fas fa-envelope"></i> Get in Touch
+            <!-- Secondary CTA -->
+            <a href="https://drive.google.com/drive/folders/1v7imTkqH-aocHah8-mOYI3E2C10Btp9Y" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 transition-all duration-200 hover:-translate-y-0.5">
+              <i class="fas fa-download text-cyan-400"></i> Download CV
+            </a>
+
+            <!-- Tertiary CTA -->
+            <a href="contact/index.html" class="inline-flex items-center gap-2 px-3 py-3.5 text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors group">
+              Get in Touch
+              <i class="fas fa-arrow-right text-xs transition-transform duration-200 group-hover:translate-x-1"></i>
             </a>
           </div>
 
         </div>
 
-        <!-- Vertical Divider -->
-        <div class="scroll-anim opacity-100 visible hidden lg:block w-px h-72 bg-gradient-to-b from-transparent via-cyan-500/50 to-transparent" data-anim="fade-down" data-delay="250"></div>
-
-        <!-- Right Column: Profile Avatar -->
-        <div class="scroll-anim opacity-100 visible flex justify-center items-center w-full lg:w-auto shrink-0" data-anim="fade-left" data-delay="300">
+        <!-- Right Column: Framed Portrait Card (5 Cols) -->
+        <div class="scroll-anim lg:col-span-5 flex justify-center lg:justify-end" data-anim="fade-left" data-delay="300">
           <div class="relative group">
-            <div class="absolute -inset-1.5 rounded-full bg-gradient-to-r from-cyan-500 via-teal-400 to-blue-600 blur-lg transition duration-500"></div>
             
-            <div class="scroll-anim opacity-100 visible relative w-52 h-52 sm:w-64 sm:h-64 md:w-72 md:h-72 rounded-full overflow-hidden border-2 border-cyan-500/60 shadow-2xl bg-slate-100 dark:bg-slate-800" data-anim="middle-out" data-delay="450">
-              <img src="https://res.cloudinary.com/dulmfdigk/image/upload/v1788486144/Firefly_Gemini_Flash_Change_clothes_to_professional_office_suite_gray_lines_stripes_35137_p9l523.jpg" alt="Sekoala Bopape Portrait" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105"/>
+            <!-- Subtle Precision Ring -->
+            <div class="absolute -inset-3 rounded-full border border-dashed border-cyan-500/25 pointer-events-none"></div>
+            <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-cyan-500/30 via-transparent to-blue-500/30 opacity-75 blur-md transition-opacity duration-500 group-hover:opacity-100"></div>
+            
+            <!-- Portrait Container -->
+            <div class="scroll-anim relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border border-white/15 bg-slate-900 shadow-2xl p-1.5" data-anim="middle-out" data-delay="450">
+              <div class="w-full h-full rounded-full overflow-hidden bg-slate-800">
+                <img 
+                  src="https://res.cloudinary.com/dulmfdigk/image/upload/v1788486144/Firefly_Gemini_Flash_Change_clothes_to_professional_office_suite_gray_lines_stripes_35137_p9l523.jpg" 
+                  alt="Sekoala Bopape Portrait" 
+                  class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
             </div>
+
+            <!-- Floating Verification Pill -->
+            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-4 py-1.5 rounded-full bg-slate-900/95 backdrop-blur-md border border-white/15 shadow-xl flex items-center gap-2 text-xs font-medium text-slate-200">
+              <i class="fa-solid fa-terminal text-cyan-400"></i>
+              <span>Systems &amp; Web Infrastructure</span>
+            </div>
+
           </div>
         </div>
 
