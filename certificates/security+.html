@@ -1,284 +1,266 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <!-- 1. Character Encoding & Viewport -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- SEO & Search Engine Optimization Meta Tags -->
-  <title>CompTIA Security+ Certification - Portfolio</title>
-  <meta content="Official portfolio and professional hub of Sekoala Daniel Bopape. Explore IT networking, security solutions, resume, and technical expertise." name="description"/>
-  <meta content="Sekoala, IT Technician, Network Engineer, Security Officer, Polokwane, South Africa, Portfolio, Resume" name="keywords"/>
-  <meta content="Sekoala Daniel Bopape" name="author"/>
-  <link href="https://www.sekoala.co.za/" rel="canonical"/>
+  <!-- 2. Primary SEO & Document Title -->
+  <title>CompTIA Security+ | Sekoala IT &amp; Cybersecurity Portfolio</title>
+  <meta name="description" content="CompTIA Security+ Certification — Threat Analysis, Cryptography, IAM, and Security Operations." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sekoala.com/certificates/security+.html" />
 
-  <!-- Tailwind CSS Integration CDN & Custom Theme Config -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f0f9ff',
-              100: '#e0f2fe',
-              500: '#0ea5e9',
-              600: '#0284c7',
-              700: '#0369a1',
-              900: '#0c4a6e',
-            },
-            darkbg: '#0f172a',
-            darkcard: '#1e293b'
-          },
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          }
-        }
-      }
+  <!-- 3. Security Directives -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="
+      default-src 'self';
+      script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline';
+      style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com 'unsafe-inline';
+      font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+      img-src 'self' data: https:;
+      connect-src 'self';
+      frame-src https://www.google.com https://maps.google.com;
+      object-src 'none';
+      base-uri 'self';
+      form-action 'self';
+    "
+  />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- 4. Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sekoala Portfolio" />
+  <meta property="og:title" content="CompTIA Security+ | Sekoala" />
+  <meta property="og:description" content="CompTIA Security+ Certification — Threat Analysis, Cryptography, IAM, and Security Operations." />
+  <meta property="og:url" content="https://sekoala.com/certificates/security+.html" />
+  <meta property="og:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- 5. X (Twitter) Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CompTIA Security+ | Sekoala" />
+  <meta name="twitter:description" content="CompTIA Security+ Certification — Threat Analysis, Cryptography, IAM, and Security Operations." />
+  <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+
+  <!-- 6. Favicons & Mobile App Icons -->
+  <link rel="icon" type="image/x-icon" href="https://www.sekoala.co.za/assets/images/favicon/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.sekoala.co.za/assets/images/favicon/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="https://www.sekoala.co.za/assets/images/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="https://www.sekoala.co.za/manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- 7. Fonts, Tailwind CDN & Custom Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/tailwind.css" />
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/custom.css" />
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/animations.css" />
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/print.css" media="print" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <script type="application/ld+json">
+    
+    {
+        "@context":  "https://schema.org",
+        "@graph":  [
+                       {
+                           "@type":  "BreadcrumbList",
+                           "itemListElement":  [
+                                                   {
+                                                       "@type":  "ListItem",
+                                                       "position":  1,
+                                                       "name":  "Home",
+                                                       "item":  "https://www.sekoala.co.za/"
+                                                   },
+                                                   {
+                                                       "@type":  "ListItem",
+                                                       "position":  2,
+                                                       "name":  "Certificates",
+                                                       "item":  "https://www.sekoala.co.za/certificates/"
+                                                   },
+                                                   {
+                                                       "@type":  "ListItem",
+                                                       "position":  3,
+                                                       "name":  "CompTIA Security+",
+                                                       "item":  "https://www.sekoala.co.za/certificates/security+.html"
+                                                   }
+                                               ]
+                       },
+                       {
+                           "@type":  "WebSite",
+                           "@id":  "https://www.sekoala.co.za/#website",
+                           "url":  "https://www.sekoala.co.za/",
+                           "name":  "Sekoala Daniel Bopape"
+                       },
+                       {
+                           "@type":  "SiteNavigationElement",
+                           "@id":  "https://www.sekoala.co.za/#navigation",
+                           "name":  [
+                                        "Home",
+                                        "Resume",
+                                        "Certificates",
+                                        "Projects",
+                                        "Contact"
+                                    ],
+                           "url":  [
+                                       "https://www.sekoala.co.za/",
+                                       "https://www.sekoala.co.za/resume/",
+                                       "https://www.sekoala.co.za/certificates/",
+                                       "https://www.sekoala.co.za/projects/",
+                                       "https://www.sekoala.co.za/form/contact-form/"
+                                   ]
+                       },
+                       {
+                           "@type":  "Person",
+                           "@id":  "https://www.sekoala.co.za/#person",
+                           "name":  "Sekoala Daniel Bopape",
+                           "jobTitle":  "IT Technician \u0026 Network Engineer",
+                           "url":  "https://www.sekoala.co.za/",
+                           "address":  {
+                                           "@type":  "PostalAddress",
+                                           "addressLocality":  "Polokwane",
+                                           "addressRegion":  "Limpopo",
+                                           "addressCountry":  "South Africa"
+                                       },
+                           "knowsAbout":  [
+                                              "IT Support",
+                                              "Network Engineering",
+                                              "CompTIA A+",
+                                              "CCNA",
+                                              "CompTIA Security+",
+                                              "Windows OS Troubleshooting"
+                                          ]
+                       }
+                   ]
     }
+
   </script>
-
-  <!-- Google Fonts: Inter & JetBrains Mono -->
-  <link href="https://fonts.googleapis.com" rel="preconnect"/>
-  <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
-
-  <!-- Font Awesome 6 Icons -->
-  <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
-
-  <!-- Favicon & Site Icons -->
-  <link href="https://www.sekoala.co.za/favicon.ico" rel="icon" type="image/x-icon"/>
-  <link href="https://www.sekoala.co.za/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-  <link href="https://www.sekoala.co.za/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
-  <link href="https://www.sekoala.co.za/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-
-  <!-- Site Feed Links & Verifications -->
-  <link href="https://www.sekoala.co.za/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml"/>
-  <meta content="73A456F8AA3E8133B752E6AAFCCE940F" name="msvalidate.01"/>
-  <meta content="_OnsAylom5--XcLxkj6hcC221sOEWPyjR3u6PMTrvyo" name="google-site-verification"/>
-  <meta content="4699637a26d7d589" name="yandex-verification"/>
-
-  <!-- Microsoft Clarity Analytics -->
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "y3qdhcjxsi");
-  </script>
-
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-KSTRDP6H');</script>
-
-  <!-- Google tag (gtag.js) -->
-  <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-G6XQZRTLZ3"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-G6XQZRTLZ3');
-  </script>
-
-  <!-- Search Engine Robots Control -->
-  <meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="robots"/>
-  <meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="googlebot"/>
-  <meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="bingbot"/>
-
-  <!-- Structured Data Enhancement 1: Breadcrumbs -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://www.sekoala.co.za/"
-      }
-    ]
-  }
-  </script>
-
-  <!-- Structured Data Enhancement 2: SiteNavigationElement (For Sitelinks) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://www.sekoala.co.za/#website",
-        "url": "https://www.sekoala.co.za/",
-        "name": "Sekoala Daniel Bopape"
-      },
-      {
-        "@type": "SiteNavigationElement",
-        "@id": "https://www.sekoala.co.za/#navigation",
-        "name": ["Home", "Resume", "Certificates", "Projects", "Contact"],
-        "url": [
-          "https://www.sekoala.co.za/",
-          "https://www.sekoala.co.za/resume/",
-          "https://www.sekoala.co.za/certificates/",
-          "https://www.sekoala.co.za/projects/",
-          "https://www.sekoala.co.za/contact/"
-        ]
-      }
-    ]
-  }
-  </script>
-
- 
 </head>
-  
-<body class='bg-cyan-50 text-slate-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300 min-h-screen'>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white flex flex-col min-h-screen">
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="https://www.sekoala.co.za/index.html" class="flex items-center gap-3 font-bold text-xl tracking-tight text-white">
+          <img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala Bopape logo" class="h-8 w-8" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
+          <span class="flex flex-col leading-tight"><span><span class="brand-sekoala">SEKOALA</span> <span class="brand-bopape">BOPAPE</span></span><small class="lg:hidden xl:block text-xs font-normal leading-tight text-slate-400">IT infrastructure, networking &amp; cybersecurity</small></span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex shrink-0 items-center gap-2 xl:gap-4 whitespace-nowrap text-sm font-medium text-slate-300" aria-label="Main Navigation">
+          <a href="https://www.sekoala.co.za/index.html" class="hover:text-sky-400 transition">Home</a>
+          <a href="https://www.sekoala.co.za/about/index.html" class="hover:text-sky-400 transition">About</a>
+          <div class="relative group" data-mega-menu>
+            <button type="button" class="flex items-center gap-1 hover:text-sky-400 transition py-2" aria-expanded="false">
+              <span>Projects</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="mega-panel" role="group" aria-label="Project menu">
+  <div class="mega-panel-brand">
+    <img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala Bopape logo" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
     
-<!-- Google Tag Manager (noscript) -->
-<noscript>
-  <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-KSTRDP6H" style="display:none;visibility:hidden" width="0"></iframe>
-</noscript>
-<!-- End Google Tag Manager (noscript) -->
-
-<!-- SECTION: Interactive Floating Action Bar -->
-<div class="floating-action-bar fixed z-50 bottom-4 left-1/2 -translate-x-1/2 flex flex-row space-x-2 md:space-x-0 md:space-y-3 md:bottom-auto md:left-auto md:right-4 md:top-1/2 md:-translate-y-1/2 md:flex-col bg-white/90 dark:bg-slate-900/90 backdrop-blur-md p-2 rounded-2xl shadow-2xl border border-cyan-500/30 dark:border-slate-800 transition-all duration-300">
     
-  <!-- WhatsApp Button -->
-  <a aria-label="WhatsApp" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="https://wa.me/27711405870?text=Hello%20Sekoala,%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20job%20opportunity%20with%20you." rel="noopener noreferrer" target="_blank">
-    <i class="fa-brands fa-whatsapp text-lg md:text-xl"></i>
-    <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">
-      Chat on WhatsApp
-    </span>
-  </a>
-
-  <!-- Phone Button -->
-  <a aria-label="Call Directly" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#34A853] hover:bg-[#2e964a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="tel:0711405870">
-    <i class="fa-solid fa-phone text-base md:text-lg"></i>
-    <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">
-      Call: 071 140-5870
-    </span>
-  </a>
-
-  <!-- Gmail Button -->
-  <a aria-label="Send Email" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#EA4335] hover:bg-[#d9382a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="mailto:sekoalabopape@gmail.com">
-    <i class="fa-solid fa-envelope text-base md:text-lg"></i>
-    <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">
-      Send Email
-    </span>
-  </a>
-
-  <!-- Back To Top Button -->
-  <a aria-label="Back to top" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="#top" id="back-to-top">
-    <i class="fa-solid fa-arrow-up text-base md:text-lg"></i>
-    <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">
-      Back to top
-    </span>
-  </a>
-
-  <!-- Dark / Light Theme Toggle Switcher -->
-  <button aria-label="Toggle Theme" class="theme-toggle-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-cyan-500 hover:bg-cyan-600 dark:bg-slate-800 dark:hover:bg-slate-700 text-white dark:text-cyan-400 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" id="themeToggle" type="button">
-    <i class="fa-solid fa-moon text-base md:text-lg" id="themeIcon"></i>
-    <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">
-      Toggle Light/Dark Theme
-    </span>
-  </button>
-
+  </div>
+  <div class="mega-panel-links">
+    <a href="https://www.sekoala.co.za/projects/index.html" class="block px-3 py-2 rounded-lg hover:bg-slate-800 text-sky-400 font-semibold"><span class="mega-link-title">All Lab &amp; Enterprise Projects &rarr;</span><p class="mega-link-description">Browse the full collection of hands-on labs and enterprise infrastructure projects.</p></a>
+    <a href="https://www.sekoala.co.za/projects/cisco-lab.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Cisco Routing &amp; Switching Lab</span><p class="mega-link-description">Configure and troubleshoot routed and switched networks in a practical Cisco lab.</p></a>
+    <a href="https://www.sekoala.co.za/projects/cybersecurity-lab.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Cybersecurity SIEM &amp; SOC Lab</span><p class="mega-link-description">Explore SIEM monitoring, alert triage, and security operations workflows.</p></a>
+  </div>
+  <div class="mega-panel-links">
+    <a href="https://www.sekoala.co.za/projects/enterprise-network.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Enterprise Network Architecture</span><p class="mega-link-description">Design segmented, scalable networks for enterprise environments.</p></a>
+    <a href="https://www.sekoala.co.za/projects/incident-response.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Incident Response Playbook</span><p class="mega-link-description">Follow practical steps for incident investigation, containment, and recovery.</p></a>
+    <a href="https://www.sekoala.co.za/projects/linux-server.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Linux Server Hardening</span><p class="mega-link-description">Secure Linux servers through hardening, access control, and service configuration.</p></a>
+  </div>
+  <div class="mega-panel-links">
+    <a href="https://www.sekoala.co.za/projects/windows-server.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Windows Server &amp; Active Directory</span><p class="mega-link-description">Explore Windows Server administration and identity management with Active Directory.</p></a>
+    <a href="https://www.sekoala.co.za/projects/network-security.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">Network Security &amp; Firewalls</span><p class="mega-link-description">Apply firewall policies and network controls to protect infrastructure.</p></a>
+    <a href="https://www.sekoala.co.za/projects/troubleshooting.html" class="block px-3 py-1.5 rounded hover:bg-slate-800"><span class="mega-link-title">IT Infrastructure Troubleshooting</span><p class="mega-link-description">Diagnose and resolve common network and systems infrastructure issues.</p></a>
+  </div>
 </div>
+          </div>
+          <div class="relative group" data-mega-menu>
+  <button type="button" class="flex items-center gap-1 hover:text-sky-400 transition py-2" aria-expanded="false">
+    <span>Certifications</span>
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="mega-panel" role="group" aria-label="Certification menu">
+    <div class="mega-panel-brand">
+      
+<img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala logo" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
+    </div>
+    <div class="mega-panel-links">
+      <a href="https://www.sekoala.co.za/certificates/index.html" class="mega-menu-link"><span class="mega-link-title">All Certifications</span><p class="mega-link-description">Browse the complete collection of IT and cybersecurity certifications.</p></a>
+      <a href="https://www.sekoala.co.za/certificates/a+.html" class="mega-menu-link"><span class="mega-link-title">CompTIA A+</span><p class="mega-link-description">Review foundational support, hardware, operating systems, and troubleshooting.</p></a>
+    </div>
+    <div class="mega-panel-links">
+      <a href="https://www.sekoala.co.za/certificates/ccna.html" class="mega-menu-link"><span class="mega-link-title">Cisco CCNA</span><p class="mega-link-description">Explore routing, switching, and network operations competencies.</p></a>
+      <a href="https://www.sekoala.co.za/certificates/network+.html" class="mega-menu-link"><span class="mega-link-title">CompTIA Network+</span><p class="mega-link-description">Review wired, wireless, and network troubleshooting fundamentals.</p></a>
+    </div>
+    <div class="mega-panel-links">
+      <a href="https://www.sekoala.co.za/certificates/security+.html" class="mega-menu-link"><span class="mega-link-title">CompTIA Security+</span><p class="mega-link-description">Explore security controls, risk management, and incident-response knowledge.</p></a>
+      <a href="https://www.sekoala.co.za/certificates/server+.html" class="mega-menu-link"><span class="mega-link-title">CompTIA Server+</span><p class="mega-link-description">Review server hardware, administration, storage, and recovery concepts.</p></a>
+    </div>
+  </div>
+</div>
+          <a href="https://www.sekoala.co.za/resume/index.html" class="hover:text-sky-400 transition">Resume</a>
+          <a href="https://tnse.co.za" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">TNSE Electrical</a>
+          <a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">IT-U</a>
+          <a href="https://www.sekoala.co.za/form/contact-form/index.html" class="desktop-contact whitespace-nowrap shrink-0 px-4 py-2 rounded-lg font-semibold transition"><i class="fa-solid fa-paper-plane nav-link-icon" aria-hidden="true"></i>CONTACT</a>
+        </nav>
 
-<!-- Site Header Section -->
-<header class="site-header fixed top-0 left-0 right-0 z-50 bg-cyan-500/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-cyan-600/30 dark:border-gray-800 shadow-md transition-colors duration-300" id="mainHeader">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
-    
-    <!-- Brand Group -->
-    <a class="header-brand-group flex items-center space-x-3 scroll-anim cursor-pointer group" data-anim="fade-right" data-delay="100" href="https://www.sekoala.co.za/">
-      <img alt="Sekoala Daniel Bopape Logo" class="brand-logo-nav rounded-logo h-10 w-10 object-cover rounded-full border-2 border-white dark:border-cyan-400 shadow-sm scroll-anim group-hover:scale-105 transition-transform" data-anim="middle-out" data-delay="200" data-dark="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936763/Black_White_Minimalist_Signature_Personal_Brand_Logo_20251001_145831_0001_jn93le.png" data-light="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936762/Black_White_Minimalist_Signature_Personal_Brand_Logo_20251001_145830_0000_jvtg1p.png" id="header-logo-img" src="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936762/Black_White_Minimalist_Signature_Personal_Brand_Logo_20251001_145830_0000_jvtg1p.png"/>
-      <div class="site-logo text-lg font-bold tracking-wider text-white dark:text-gray-100 scroll-anim" data-anim="fade-right" data-delay="300">
-        <span class="group-hover:text-cyan-100 dark:group-hover:text-cyan-400 transition-colors">
-          <span>SEKOALA</span> <span class="text-cyan-100 dark:text-cyan-400">BOPAPE</span>
-        </span>
+        <!-- Mobile Hamburger -->
+        <button id="hamburger-btn" type="button" class="lg:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800" aria-label="Toggle Menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
       </div>
-    </a>
+    </div>
 
-    <!-- Desktop Navigation Links -->
-    <nav class="navigation-menu hidden lg:flex items-center space-x-1" id="navMenu">
-      <ul class="flex items-center space-x-1 text-sm font-medium">
-<!-- Desktop Navigation Links for CCNA Page (Certificates Folder) -->
-<li class="scroll-anim" data-anim="fade-down" data-delay="100">
-  <a class="flex items-center px-3 py-2 rounded-md text-white hover:bg-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-cyan-400 transition-all" href="../index.html">
-    <i class="fa-solid fa-house mr-2 text-cyan-200 dark:text-cyan-400"></i> Home
-  </a>
-</li>
-
-<li class="scroll-anim" data-anim="fade-down" data-delay="150">
-  <a class="flex items-center px-3 py-2 rounded-md text-white hover:bg-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-cyan-400 transition-all" href="../resume/index.html">
-    <i class="fa-solid fa-file-pdf mr-2 text-cyan-200 dark:text-cyan-400"></i> Resume
-  </a>
-</li>
-
-<li class="scroll-anim" data-anim="fade-up" data-delay="200">
-  <a class="flex items-center px-3 py-2 rounded-md text-white hover:bg-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-cyan-400 transition-all" href="index.html">
-    <i class="fa-solid fa-certificate mr-2 text-cyan-200 dark:text-cyan-400"></i> Certificates
-  </a>
-</li>
-
-<li class="scroll-anim" data-anim="fade-right" data-delay="300">
-  <a class="flex items-center px-3 py-2 rounded-md text-white hover:bg-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-cyan-400 transition-all" href="../projects/index.html">
-    <i class="fa-solid fa-diagram-project mr-2 text-cyan-200 dark:text-cyan-400"></i> Projects
-  </a>
-</li>
-
-<li class="scroll-anim" data-anim="fade-left" data-delay="400">
-  <a class="flex items-center px-3 py-2 rounded-md text-white hover:bg-cyan-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-cyan-400 transition-all" href="../contact/index.html">
-    <i class="fa-solid fa-envelope mr-2 text-cyan-200 dark:text-cyan-400"></i> Contact
-  </a>
-</li>
-
-<li class="scroll-anim" data-anim="fade-left" data-delay="500">
-  <a class="flex items-center px-3 py-2 rounded-md bg-cyan-700 hover:bg-cyan-800 dark:bg-gray-800 dark:hover:bg-cyan-600 text-white transition-all font-semibold border border-cyan-400/30" href="https://www.it-u.co.za" rel="noopener noreferrer" target="_blank">
-    <i class="fa-solid fa-laptop-code mr-2 text-cyan-300 dark:text-cyan-400"></i> Portal
-  </a>
-</li>
-      </ul>
-    </nav>
-
-    <!-- Mobile Hamburger Button -->
-    <button aria-label="Toggle menu" class="hamburger lg:hidden p-2 rounded-md text-slate-800 hover:bg-cyan-200 dark:text-gray-300 dark:hover:bg-gray-800 cursor-pointer transition-colors focus:outline-none scroll-anim" data-anim="middle-out" data-delay="200" id="hamburger">
-      <i class="fa-solid fa-bars-staggered text-xl"></i>
-    </button>
-
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-2 text-sm">
+      <a href="https://www.sekoala.co.za/index.html" class="block py-2 text-slate-200 hover:text-sky-400">Home</a>
+      <a href="https://www.sekoala.co.za/about/index.html" class="block py-2 text-slate-200 hover:text-sky-400">About</a>
+      <div class="mobile-projects-accordion">
+  <button type="button" class="mobile-accordion-toggle" data-accordion-btn="mobile-projects-submenu" aria-expanded="false" aria-controls="mobile-projects-submenu">
+    <span><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projects</span>
+    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+  </button>
+  <div id="mobile-projects-submenu" class="mobile-accordion-submenu hidden">
+    <a href="https://www.sekoala.co.za/projects/index.html" class="text-slate-300 hover:text-sky-400">All Lab &amp; Enterprise Projects</a>
+    <a href="https://www.sekoala.co.za/projects/cisco-lab.html" class="text-slate-300 hover:text-sky-400">Cisco Routing &amp; Switching Lab</a>
+    <a href="https://www.sekoala.co.za/projects/cybersecurity-lab.html" class="text-slate-300 hover:text-sky-400">Cybersecurity SIEM &amp; SOC Lab</a>
+    <a href="https://www.sekoala.co.za/projects/enterprise-network.html" class="text-slate-300 hover:text-sky-400">Enterprise Network Architecture</a>
+    <a href="https://www.sekoala.co.za/projects/incident-response.html" class="text-slate-300 hover:text-sky-400">Incident Response Playbook</a>
+    <a href="https://www.sekoala.co.za/projects/linux-server.html" class="text-slate-300 hover:text-sky-400">Linux Server Hardening</a>
+    <a href="https://www.sekoala.co.za/projects/windows-server.html" class="text-slate-300 hover:text-sky-400">Windows Server &amp; Active Directory</a>
+    <a href="https://www.sekoala.co.za/projects/network-security.html" class="text-slate-300 hover:text-sky-400">Network Security &amp; Firewalls</a>
+    <a href="https://www.sekoala.co.za/projects/troubleshooting.html" class="text-slate-300 hover:text-sky-400">IT Infrastructure Troubleshooting</a>
   </div>
-
-  <!-- Mobile Dropdown Navigation -->
-  <div class="hidden lg:hidden bg-cyan-600 dark:bg-gray-900 border-b border-cyan-700 dark:border-gray-800 px-4 pt-2 pb-4 space-y-1 shadow-lg" id="mobileNavMenu">
-<!-- Mobile Navigation Links for CCNA Page (Certificates Folder) -->
-<a class="flex items-center px-3 py-2.5 rounded-md text-white dark:text-gray-200 hover:bg-cyan-700 dark:hover:bg-gray-800 font-medium scroll-anim" data-anim="fade-right" data-delay="100" href="../index.html">
-  <i class="fa-solid fa-house w-6 text-cyan-200 dark:text-cyan-400"></i> Home
-</a>
-
-<a class="flex items-center px-3 py-2.5 rounded-md text-white dark:text-gray-200 hover:bg-cyan-700 dark:hover:bg-gray-800 font-medium scroll-anim" data-anim="fade-up" data-delay="150" href="../resume/index.html">
-  <i class="fa-solid fa-file-pdf w-6 text-cyan-200 dark:text-cyan-400"></i> Resume
-</a>
-
-<a class="flex items-center px-3 py-2.5 rounded-md text-white dark:text-gray-200 hover:bg-cyan-700 dark:hover:bg-gray-800 font-medium scroll-anim" data-anim="fade-left" data-delay="200" href="index.html">
-  <i class="fa-solid fa-certificate w-6 text-cyan-200 dark:text-cyan-400"></i> Certificates
-</a>
-
-<a class="flex items-center px-3 py-2.5 rounded-md text-white dark:text-gray-200 hover:bg-cyan-700 dark:hover:bg-gray-800 font-medium scroll-anim" data-anim="fade-down" data-delay="250" href="../projects/index.html">
-  <i class="fa-solid fa-diagram-project w-6 text-cyan-200 dark:text-cyan-400"></i> Projects
-</a>
-
-<a class="flex items-center px-3 py-2.5 rounded-md text-white dark:text-gray-200 hover:bg-cyan-700 dark:hover:bg-gray-800 font-medium scroll-anim" data-anim="middle-out" data-delay="300" href="../contact/index.html">
-  <i class="fa-solid fa-envelope w-6 text-cyan-200 dark:text-cyan-400"></i> Contact
-</a>
-
-<a class="flex items-center px-3 py-2.5 rounded-md bg-cyan-700 dark:bg-gray-800 text-white font-medium border border-cyan-400/30 dark:border-gray-700 scroll-anim" data-anim="fade-up" data-delay="350" href="https://www.it-u.co.za" rel="noopener noreferrer" target="_blank">
-  <i class="fa-solid fa-laptop-code w-6 text-cyan-300 dark:text-cyan-400"></i> Developer Portal
-</a>
+</div>
+      <div class="mobile-nav-accordion">
+  <button type="button" class="mobile-accordion-toggle" data-accordion-btn="mobile-certifications-submenu" aria-expanded="false" aria-controls="mobile-certifications-submenu">
+    <span><i class="fa-solid fa-certificate" aria-hidden="true"></i> Certifications</span>
+    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+  </button>
+  <div id="mobile-certifications-submenu" class="mobile-accordion-submenu hidden">
+    <a href="https://www.sekoala.co.za/certificates/index.html" class="text-slate-300 hover:text-sky-400">All Certifications</a>
+    <a href="https://www.sekoala.co.za/certificates/a+.html" class="text-slate-300 hover:text-sky-400">CompTIA A+</a>
+    <a href="https://www.sekoala.co.za/certificates/ccna.html" class="text-slate-300 hover:text-sky-400">Cisco CCNA</a>
+    <a href="https://www.sekoala.co.za/certificates/network+.html" class="text-slate-300 hover:text-sky-400">CompTIA Network+</a>
+    <a href="https://www.sekoala.co.za/certificates/security+.html" class="text-slate-300 hover:text-sky-400">CompTIA Security+</a>
+    <a href="https://www.sekoala.co.za/certificates/server+.html" class="text-slate-300 hover:text-sky-400">CompTIA Server+</a>
   </div>
-</header>
+</div>
+      <a href="https://www.sekoala.co.za/resume/index.html" class="block py-2 text-slate-200 hover:text-sky-400">Resume</a>
+      <a href="https://www.sekoala.co.za/form/contact-form/index.html" class="block py-2 text-sky-400 font-semibold"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>CONTACT</a>
+            <a href="https://tnse.co.za" target="_blank" rel="noopener noreferrer" class="block py-2 text-slate-200 hover:text-sky-400">TNSE Electrical</a>
+      
+      <a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="block py-2 text-slate-200 hover:text-sky-400">IT-U</a>
+  </div>
+  </header>
 
 
 
@@ -476,201 +458,124 @@
 </section>
 </main>
 
-<!-- FOOTER SECTION (WITH HEADING ICONS, DYNAMIC LOGOS, SOCIAL CONNECT & LEGAL/COOKIE ROW) -->
-<footer class="bg-slate-100 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-12 mt-20 transition-colors duration-300 scroll-anim" data-anim="middle-out" data-delay="100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <!-- ROW 1: Main Grid Navigation, Socials, Newsletter & Contact Info -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
-            
-            <!-- Column 1: Brand & Description (Fade Right: Left to Right) -->
-            <div class="lg:col-span-1 scroll-anim" data-anim="fade-right" data-delay="150">
-                <a class="flex items-center space-x-3 group" href="https://www.sekoala.co.za">
-                    <!-- Sekoala Logo - Light Mode -->
-                    <img alt="Sekoala Bopape Logo (Light)" class="h-12 w-auto object-contain rounded-xl dark:hidden group-hover:scale-105 transition-transform duration-200 scroll-anim" data-anim="middle-in" data-delay="200" src="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936762/Black_White_Minimalist_Signature_Personal_Brand_Logo_20251001_145830_0000_jvtg1p.png" />  
-                    
-                    <!-- Sekoala Logo - Dark Mode -->
-                    <img alt="Sekoala Bopape Logo (Dark)" class="h-12 w-auto object-contain rounded-xl hidden dark:inline-block group-hover:scale-105 transition-transform duration-200 scroll-anim" data-anim="middle-in" data-delay="200" src="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936763/Black_White_Minimalist_Signature_Personal_Brand_Logo_20251001_145831_0001_jn93le.png" />  
-                    
-                    <div>
-                        <span class="block font-bold text-lg tracking-wide text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition">Sekoala Bopape</span>
-                        <span class="block text-xs text-cyan-600 dark:text-cyan-400 font-medium">Polokwane, Limpopo</span>
-                    </div>
-                </a>
-
-                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mt-3 scroll-anim" data-anim="fade-up" data-delay="250">
-                    Professional IT specialist, web developer, and network engineer specializing in hardware diagnostics, cloud solutions, and zero-hosting web architecture based in Polokwane, Limpopo.
-                </p>
-            </div>
-
-            <!-- Column 2: Our Success Projects (Fade Down: Top to Bottom) -->
-            <div class="scroll-anim" data-anim="fade-down" data-delay="200">
-                <h4 class="text-slate-900 dark:text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center space-x-2 scroll-anim" data-anim="middle-in" data-delay="250">
-                    <i class="fa-solid fa-diagram-project text-cyan-600 dark:text-cyan-400"></i>
-                    <span>Our Projects</span>
-                </h4>
-                <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 dark:text-slate-400 marker:text-cyan-600 dark:marker:text-cyan-400">
-                    <li class="scroll-anim" data-anim="fade-right" data-delay="300">
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="https://tnseelectricalprojects.blogspot.com/" rel="noopener noreferrer" target="_blank">TNSE Electrical</a>
-                    </li>
-                    <li class="scroll-anim" data-anim="fade-right" data-delay="350">
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="https://www.sekoala.co.za" rel="noopener noreferrer" target="_blank">About Sekoala</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Column 3: Quick Navigation (Middle Out) -->
-            <div class="scroll-anim" data-anim="middle-out" data-delay="250">
-                <h4 class="text-slate-900 dark:text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center space-x-2 scroll-anim" data-anim="fade-down" data-delay="300">
-                    <i class="fa-solid fa-compass text-cyan-600 dark:text-cyan-400"></i>
-                    <span>Quick Links</span>
-                </h4>
-                <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 dark:text-slate-400 marker:text-cyan-600 dark:marker:text-cyan-400">
-                    <li class="scroll-anim" data-anim="fade-up" data-delay="350">
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="https://www.it-u.co.za/#services">IT Services</a>
-                    </li>
-                    <li class="scroll-anim" data-anim="fade-up" data-delay="400">
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="https://www.it-u.co.za/#faq-section">FAQs</a>
-                    </li>
-                    <li class="scroll-anim" data-anim="fade-up" data-delay="450">
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="https://www.it-u.co.za/#contactForm">Get Support</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Column 4: Contact Info (Fade Up: Bottom to Top) -->
-            <div class="scroll-anim" data-anim="fade-up" data-delay="300">
-                <h4 class="text-slate-900 dark:text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center space-x-2 scroll-anim" data-anim="middle-in" data-delay="350">
-                    <i class="fa-solid fa-headset text-cyan-600 dark:text-cyan-400"></i>
-                    <span>Contact Info</span>
-                </h4>
-                <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-400">
-                    <li class="flex items-start scroll-anim" data-anim="fade-left" data-delay="400">
-                        <i class="fa-solid fa-location-dot text-cyan-600 dark:text-cyan-400 mr-2.5 mt-1"></i>
-                        <span>1354/5 Ramathope, Ga-Mothiba, Nobody, Polokwane, 0726</span>
-                    </li>
-                    <li class="flex items-center scroll-anim" data-anim="fade-left" data-delay="450">
-                        <i class="fa-solid fa-phone text-cyan-600 dark:text-cyan-400 mr-2.5"></i>
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="tel:+27711405870">+27 71 140 5870</a>
-                    </li>
-                    <li class="flex items-center scroll-anim" data-anim="fade-left" data-delay="500">
-                        <i class="fa-solid fa-envelope text-cyan-600 dark:text-cyan-400 mr-2.5"></i>
-                        <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition" href="mailto:sekoalabopape@gmail.com">sekoalabopape@gmail.com</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Column 5: Newsletter Subscribe (Fade Left: Right to Left) -->
-            <div class="scroll-anim" data-anim="fade-left" data-delay="350">
-                <h4 class="text-slate-900 dark:text-white font-bold text-sm uppercase tracking-wider mb-4 flex items-center space-x-2 scroll-anim" data-anim="fade-down" data-delay="400">
-                    <i class="fa-solid fa-paper-plane text-cyan-600 dark:text-cyan-400"></i>
-                    <span>Subscribe</span>
-                </h4>
-                <p class="text-xs text-slate-600 dark:text-slate-400 mb-3 scroll-anim" data-anim="fade-up" data-delay="450">
-                    Subscribe to receive system maintenance updates and tech insights.
-                </p>
-                <form action="javascript:void(0);" class="space-y-2" id="newsletterForm">
-                    <div class="relative scroll-anim" data-anim="middle-in" data-delay="500">
-                        <input class="w-full px-3 py-2 text-xs text-slate-900 dark:text-white bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500" placeholder="Enter your email..." required="required" type="email" />
-                    </div>
-                    <button class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-xs py-2 px-4 rounded-lg transition duration-200 flex items-center justify-center space-x-2 scroll-anim" data-anim="middle-out" data-delay="550" type="submit">
-                        <i class="fa-solid fa-bell"></i>
-                        <span>Subscribe Now</span>
-                    </button>
-                </form>
-            </div>
-
+  <!-- Footer -->
+  <footer class="bg-slate-900 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-5">
+        <div>
+          <a href="https://www.sekoala.co.za/index.html" class="flex items-center gap-3 font-bold text-white">
+            <img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala Bopape logo" class="h-10 w-10 rounded-full object-cover" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
+            <span class="flex flex-col leading-tight"><span class="text-lg"><span class="brand-sekoala">SEKOALA</span> <span class="brand-bopape">BOPAPE</span></span><small class="text-xs font-normal leading-tight text-slate-400">IT infrastructure, networking &amp; cybersecurity</small></span>
+          </a>
+          <p class="mt-3 text-sm text-slate-400">Network Engineering, Systems Administration, and Cybersecurity Operations Portfolio.</p>
         </div>
 
-        <!-- ROW 2: Social Connect Bar (Middle In & Out Staggered) -->
-        <div class="border-t border-slate-200 dark:border-slate-800 py-6 my-2 flex flex-col sm:flex-row items-center justify-between gap-4 scroll-anim" data-anim="middle-out" data-delay="200">
-            <div class="flex items-center space-x-2 text-slate-900 dark:text-white font-bold text-sm scroll-anim" data-anim="fade-right" data-delay="250">
-                <i class="fa-solid fa-share-nodes text-cyan-600 dark:text-cyan-400"></i>
-                <span>Connect With Us:</span>
-            </div>
-            
-            <div class="flex items-center space-x-3">
-                <!-- Facebook -->
-                <a aria-label="Facebook" class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition duration-200 scroll-anim" data-anim="middle-in" data-delay="300" href="https://facebook.com" rel="noopener noreferrer" target="_blank">
-                    <i class="fa-brands fa-facebook-f text-sm"></i>
-                </a>
-                <!-- TikTok -->
-                <a aria-label="TikTok" class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-black hover:text-white dark:hover:bg-slate-700 transition duration-200 scroll-anim" data-anim="middle-in" data-delay="350" href="https://tiktok.com" rel="noopener noreferrer" target="_blank">
-                    <i class="fa-brands fa-tiktok text-sm"></i>
-                </a>
-                <!-- Instagram -->
-                <a aria-label="Instagram" class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-pink-600 hover:text-white dark:hover:bg-pink-600 transition duration-200 scroll-anim" data-anim="middle-in" data-delay="400" href="https://instagram.com" rel="noopener noreferrer" target="_blank">
-                    <i class="fa-brands fa-instagram text-sm"></i>
-                </a>
-                <!-- LinkedIn -->
-                <a aria-label="LinkedIn" class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 transition duration-200 scroll-anim" data-anim="middle-in" data-delay="450" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
-                    <i class="fa-brands fa-linkedin-in text-sm"></i>
-                </a>
-                <!-- YouTube -->
-                <a aria-label="YouTube" class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-red-600 hover:text-white dark:hover:bg-red-600 transition duration-200 scroll-anim" data-anim="middle-in" data-delay="500" href="https://youtube.com" rel="noopener noreferrer" target="_blank">
-                    <i class="fa-brands fa-youtube text-sm"></i>
-                </a>
-            </div>
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-diagram-project text-sky-400" aria-hidden="true"></i>Our Projects</span></h3>
+          <ul class="mt-3 space-y-2 text-sm text-slate-400">
+          <li><a href="https://tnse.co.za" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400">TNSE Electrical</a></li>
+          <li><a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400">IT-U</a></li>
+        </ul>
         </div>
 
-<!-- ROW 3: Legal, POPIA Compliance & Cookies Policy Bar (Fade Up & Fade Down Split) -->
-<div class="border-t border-slate-200 dark:border-slate-800 py-6 my-2 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600 dark:text-slate-400 scroll-anim" data-anim="fade-up" data-delay="200">
-    <div class="flex items-center space-x-2 scroll-anim" data-anim="fade-right" data-delay="250">
-        <i class="fa-solid fa-cookie-bite text-cyan-600 dark:text-cyan-400 text-sm"></i>
-        <span>We use essential cookies &amp; POPIA compliant analytics to ensure optimum site speed and security.</span>
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-link text-sky-400" aria-hidden="true"></i>Quick Links</span></h3>
+          <ul class="mt-3 space-y-2 text-sm text-slate-400">
+            <li><a href="https://www.sekoala.co.za/about/index.html" class="hover:text-sky-400">About Me</a></li>
+            <li><a href="https://www.sekoala.co.za/projects/index.html" class="hover:text-sky-400">Projects</a></li>
+            <li><a href="https://www.sekoala.co.za/certificates/index.html" class="hover:text-sky-400">Certifications</a></li>
+            <li><a href="https://www.sekoala.co.za/resume/index.html" class="hover:text-sky-400">Curriculum Vitae</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-sky-400" aria-hidden="true"></i>Contact</span></h3>
+          <address class="mt-3 space-y-2 text-sm not-italic text-slate-400">
+            <p>1354/5 Ramathope<br />Ga-Mothiba, Nobody<br />Polokwane, 0726</p>
+            <p><a href="tel:+27711405870" class="hover:text-sky-400">+27 71 140 5870</a></p>
+            <p><a href="https://www.sekoala.co.za/form/contact-form/index.html" class="hover:text-sky-400"><i class="fa-solid fa-paper-plane mr-1" aria-hidden="true"></i>CONTACT</a></p>
+          </address>
+          <iframe class="mt-4 h-36 w-full rounded-lg border border-slate-700" src="https://maps.google.com/maps?q=1354%2F5%20Ramathope%2C%20Ga-Mothiba%2C%20Nobody%2C%20Polokwane%2C%200726&amp;output=embed" title="Map to Sekoala Bopape" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-envelope-open-text text-sky-400" aria-hidden="true"></i>Subscribe</span></h3>
+          <p class="mt-3 text-sm text-slate-400">Get lab write-ups and infrastructure notes.</p>
+          <form id="newsletter-form" class="mt-3 flex flex-col gap-2">
+            <input type="email" required placeholder="you@domain.com" class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
+            <button type="submit" class="rounded-lg bg-sky-500 px-3 py-2 text-sm font-semibold text-slate-950 hover:bg-sky-400"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>SUBSCRIBE</button>
+          </form>
+          <p id="newsletter-status" class="mt-2 hidden text-xs text-sky-400"></p>
+        </div>
+      </div>
+
+      <section class="mt-10 flex flex-col gap-4 border-t border-slate-800 pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-share-nodes text-sky-400" aria-hidden="true"></i>Connect With Us</span></h3>
+        <div class="flex flex-wrap gap-3 sm:mt-0">
+          <a href="https://www.facebook.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://x.com/sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          <a href="https://www.tiktok.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </section>
+
+      <section class="mt-6 flex flex-col gap-4 border-t border-slate-800 pt-6 md:flex-row md:items-center md:justify-between">
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-scale-balanced text-sky-400" aria-hidden="true"></i>Legal</span></h3>
+          <p class="mt-3 text-sm text-slate-400">We use essential cookies &amp; POPIA compliant analytics to ensure optimum site speed and security.</p>
+        </div>
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-400 md:justify-end" aria-label="Legal links">
+          <a href="https://www.sekoala.co.za/legal/privacy-policy/index.html" class="hover:text-sky-400"><strong>Privacy Policy (POPIA)</strong></a>
+          <a href="https://www.sekoala.co.za/legal/terms-of-service/index.html" class="hover:text-sky-400"><strong>Terms of Service</strong></a>
+          <a href="https://www.sekoala.co.za/legal/cookie-policy/index.html" class="hover:text-sky-400"><strong>Cookie Settings</strong></a>
+        </nav>
+      </section>
+
+      <div class="mt-6 flex flex-col gap-2 border-t border-slate-800 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; 2026 Sekoala Bopape. All rights reserved.</p>
+        <p class="flex items-center gap-2">Developed by <a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sky-400 hover:underline"><img src="https://www.sekoala.co.za/assets/images/logo/logo-dark-mode.png" alt="IT-U logo" class="h-7 w-7 object-cover" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/logo-dark-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/logo-light-mode.png" /><i class="fa-solid fa-code" aria-hidden="true"></i><span>IT-U</span></a></p>
+        <p class="font-mono">Building resilient infrastructure. Connecting a more secure future.</p>
+      </div>
     </div>
-    
-    <ul class="flex flex-wrap items-center space-x-6 font-medium">
-        <li class="scroll-anim" data-anim="fade-left" data-delay="300">
-            <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition flex items-center space-x-1.5" href="https://www.sekoala.co.za/legal/privacy-policy/index.html">
-                <i class="fa-solid fa-shield-halved text-[10px]"></i>
-                <span>Privacy Policy (POPIA)</span>
-            </a>
-        </li>
-        <li class="scroll-anim" data-anim="fade-left" data-delay="350">
-            <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition flex items-center space-x-1.5" href="https://www.sekoala.co.za/legal/terms-of-service/index.html">
-                <i class="fa-solid fa-file-contract text-[10px]"></i>
-                <span>Terms of Service</span>
-            </a>
-        </li>
-        <li class="scroll-anim" data-anim="fade-left" data-delay="400">
-            <a class="hover:text-cyan-600 dark:hover:text-cyan-400 transition flex items-center space-x-1.5" href="https://www.sekoala.co.za/legal/cookie-policy/index.html">
-                <i class="fa-solid fa-cookie text-[10px]"></i>
-                <span>Cookie Settings</span>
-            </a>
-        </li>
-    </ul>
-</div>
-      
-        <!-- ROW 4: Bottom Copyright & Developer Branding (Fade Up & Middle In) -->
-        <div class="border-t border-slate-200 dark:border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 scroll-anim" data-anim="fade-up" data-delay="200">
-            
-            <!-- Copyright Line -->
-            <p class="font-medium text-slate-700 dark:text-slate-300 text-xs text-center sm:text-left scroll-anim" data-anim="fade-right" data-delay="150">
-                &copy; 2026 Sekoala Daniel Bopape. All Rights Reserved.
-            </p>
-            
-            <!-- Branding Container -->
-            <div class="footer-brand-container flex items-center gap-2.5 bg-cyan-50/80 dark:bg-gray-900/80 border border-cyan-500/40 dark:border-gray-800 px-4 py-2 rounded-full shadow-sm backdrop-blur-sm scroll-anim" data-anim="middle-out" data-delay="200">
-                <span class="text-xs font-semibold tracking-wider uppercase text-gray-500 dark:text-gray-400 scroll-anim" data-anim="fade-down" data-delay="250">Powered by</span>
-                
-                <img alt="Copilot Logo" class="footer-copilot-img h-5 w-auto object-contain transition-transform hover:scale-105 scroll-anim" data-anim="middle-in" data-delay="300" src="https://res.cloudinary.com/dulmfdigk/image/upload/v1765936308/copilot_image_1765908460899_xiwnqc.png"/>
-                
-                <span class="text-cyan-500/50 dark:text-gray-700 font-light">|</span>
-                
-                <i class="fa-solid fa-code footer-code-icon text-cyan-500 dark:text-gray-300 text-sm scroll-anim" data-anim="fade-up" data-delay="350"></i>
-                
-                <a class="font-bold text-cyan-500 dark:text-gray-100 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors text-xs scroll-anim" data-anim="fade-left" data-delay="400" href="https://www.it-u.co.za" rel="noopener" target="_blank">
-                    iT-U
-                </a>
-            </div>
+  </footer>
 
-        </div>
+  <!-- SECTION: Interactive Floating Action Bar -->
+  <div class="floating-action-bar fixed z-50 bottom-4 left-1/2 -translate-x-1/2 flex flex-row space-x-2 md:space-x-0 md:space-y-3 md:bottom-auto md:left-auto md:right-4 md:top-1/2 md:-translate-y-1/2 md:flex-col bg-white/90 dark:bg-slate-900/90 backdrop-blur-md p-2 rounded-2xl shadow-2xl border border-cyan-500/30 dark:border-slate-800 transition-all duration-300">
+    <a aria-label="WhatsApp" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="https://wa.me/27711405870?text=Hello%20Sekoala,%20I%20reviewed%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20job%20opportunity%20with%20you." rel="noopener noreferrer" target="_blank">
+      <i class="fa-brands fa-whatsapp text-lg md:text-xl" aria-hidden="true"></i>
+      <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">Chat on WhatsApp</span>
+    </a>
+    <a aria-label="Call Directly" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#34A853] hover:bg-[#2e964a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="tel:+27711405870">
+      <i class="fa-solid fa-phone text-base md:text-lg" aria-hidden="true"></i>
+      <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">Call: 071 140-5870</span>
+    </a>
+    <a aria-label="Send Email" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 bg-[#EA4335] hover:bg-[#d9382a] text-white rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" href="mailto:sekoalabopape@gmail.com">
+      <i class="fa-solid fa-envelope text-base md:text-lg" aria-hidden="true"></i>
+      <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">Send Email</span>
+    </a>
+    <button aria-label="Back to top" class="float-btn group relative flex items-center justify-center w-10 h-10 md:w-11 md:h-11 hidden bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl shadow-md transition-all duration-300 transform hover:scale-105" id="back-to-top" type="button">
+      <i class="fa-solid fa-arrow-up text-base md:text-lg" aria-hidden="true"></i>
+      <span class="hidden md:block pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-white shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 border border-slate-700/50">Back to top</span>
+    </button>
+  </div>
 
-    </div>
-</footer>
-  
-
-    <script src="../js/main.js"></script>
+  <!-- Core Scripts -->
+  <script defer src="https://www.sekoala.co.za/assets/js/main.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/navigation.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/hamburger.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/mega-menu.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/back-to-top.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/accordion.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/carousel.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/contact-form.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/newsletter.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/parallax.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/search.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/toggle.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/typed.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/unsubscribe.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/canvas.js"></script>
 </body>
 </html>

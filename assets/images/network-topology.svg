@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title description">
+  <title id="title">Segmented infrastructure lab topology</title>
+  <desc id="description">Internet traffic passes through an edge firewall to a core switch, which routes isolated DMZ, corporate, server, and security monitoring networks.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111c32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      text { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+      .title { fill: #f8fafc; font-size: 19px; font-weight: 700; letter-spacing: 1.4px; }
+      .label { fill: #e2e8f0; font-size: 15px; font-weight: 600; }
+      .detail { fill: #94a3b8; font-size: 12px; }
+      .node { fill: #111c32; stroke: #334155; stroke-width: 1.5; }
+      .segment { fill: #0b1425; stroke: #334155; stroke-width: 1.5; }
+      .line { fill: none; stroke: #38bdf8; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1000" height="520" rx="22" fill="url(#background)"/>
+  <path d="M24 72H976" stroke="#1e293b"/>
+  <rect x="24" y="24" width="5" height="30" rx="2.5" fill="url(#accent)"/>
+  <text class="title" x="42" y="46">SEGMENTED INFRASTRUCTURE LAB</text>
+  <text class="detail" x="42" y="94">Controlled traffic flow across isolated network zones</text>
+
+  <path class="line" d="M178 268H232M376 268H435M584 268H630M630 153V383M630 153H674M630 268H674M630 383H674"/>
+  <path d="M626 149l8 4-8 4M626 264l8 4-8 4M626 379l8 4-8 4" fill="none" stroke="#34d399" stroke-width="2"/>
+
+  <rect class="node" x="36" y="230" width="142" height="76" rx="12"/>
+  <circle cx="62" cy="254" r="7" fill="#38bdf8"/>
+  <text class="label" x="78" y="259">Internet</text>
+  <text class="detail" x="54" y="284">External networks</text>
+
+  <rect class="node" x="232" y="226" width="144" height="84" rx="12"/>
+  <path d="M253 250h22v18h-22zM258 244v6m12-6v6m-12 18v6m12-6v6" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text class="label" x="284" y="256">Edge Firewall</text>
+  <text class="detail" x="253" y="286">Policy enforcement</text>
+
+  <rect class="node" x="435" y="226" width="149" height="84" rx="12"/>
+  <path d="M455 247h26v8h-26zm0 13h26v8h-26zm4 4h3m8 0h3m-11-13h3m8 0h3" fill="none" stroke="#34d399" stroke-width="2"/>
+  <text class="label" x="489" y="256">Core Switch</text>
+  <text class="detail" x="455" y="286">VLAN routing / ACLs</text>
+
+  <rect class="segment" x="674" y="112" width="290" height="82" rx="12"/>
+  <rect x="674" y="112" width="4" height="82" rx="2" fill="#fbbf24"/>
+  <text class="label" x="696" y="143">DMZ</text>
+  <text class="detail" x="696" y="166">VLAN 10  ·  Public-facing services</text>
+
+  <rect class="segment" x="674" y="227" width="290" height="82" rx="12"/>
+  <rect x="674" y="227" width="4" height="82" rx="2" fill="#38bdf8"/>
+  <text class="label" x="696" y="258">Corporate LAN</text>
+  <text class="detail" x="696" y="281">VLAN 20  ·  Managed user devices</text>
+
+  <rect class="segment" x="674" y="342" width="290" height="82" rx="12"/>
+  <rect x="674" y="342" width="4" height="82" rx="2" fill="#34d399"/>
+  <text class="label" x="696" y="373">Servers &amp; Security</text>
+  <text class="detail" x="696" y="396">VLAN 30 / 40  ·  AD, Linux, SIEM</text>
+
+  <text class="detail" x="36" y="476">Least-privilege access  ·  Segmentation  ·  Centralized monitoring</text>
+  <circle cx="950" cy="472" r="5" fill="#34d399"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "sekoala-portfolio",
+  "version": "1.0.0",
+  "description": "Sekoala IT Infrastructure, Networking & Cybersecurity Portfolio",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./assets/css/tailwind.css -o ./assets/css/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

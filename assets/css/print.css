@@ -1,0 +1,78 @@
+@media print {
+  header, footer, #back-to-top, .floating-action-bar, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .glass-card {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+  a {
+    text-decoration: none !important;
+    color: #0f172a !important;
+  }
+
+  .resume-layout {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .resume-toolbar,
+  .resume-hero-glow,
+  .resume-monogram {
+    display: none !important;
+  }
+  .resume-sheet {
+    overflow: visible !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+  .resume-sheet > .grid {
+    grid-template-columns: minmax(0, 1.7fr) minmax(14rem, 0.8fr) !important;
+  }
+  .resume-hero {
+    border-bottom: 2px solid #0e7490 !important;
+    background: #ffffff !important;
+    padding: 1.25rem 1.5rem !important;
+  }
+  .resume-sheet,
+  .resume-sheet * {
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+  .resume-eyebrow,
+  .resume-project-tags,
+  .resume-skill-group h3 {
+    color: #0e7490 !important;
+  }
+  .resume-focus-row span,
+  .resume-section-heading > span,
+  .resume-project-icon {
+    border-color: #cbd5e1 !important;
+    background: #f8fafc !important;
+  }
+  .resume-section-heading,
+  .resume-sidebar {
+    border-color: #cbd5e1 !important;
+  }
+  .resume-project-card {
+    border-color: #cbd5e1 !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+  }
+  .resume-project-title,
+  .resume-contact-link,
+  .resume-certification-list a {
+    text-decoration: none !important;
+  }
+  .resume-certification-list li {
+    border-color: #e2e8f0 !important;
+    break-inside: avoid;
+  }
+}
