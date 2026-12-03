@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sekoala.com/sitemap.xml
+Sitemap: https://www.sekoala.co.za/sitemap.xml

@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- 2. Primary SEO & Document Title -->
-  <title>Contact Confirmation & Support | Sekoala IT &amp; Cybersecurity Portfolio</title>
-  <meta name="description" content="Secondary contact endpoint and newsletter preferences for Sekoala." />
+  <title>Contact Form | Sekoala IT &amp; Cybersecurity Portfolio</title>
+  <meta name="description" content="Send a direct inquiry to Sekoala using the contact form." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://sekoala.com/form/contact-form/contact" />
+  <link rel="canonical" href="https://www.sekoala.co.za/form/contact-form/contact" />
 
   <!-- 3. Security Directives -->
   <meta
@@ -32,23 +32,21 @@
   <!-- 4. Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sekoala Portfolio" />
-  <meta property="og:title" content="Contact Confirmation & Support | Sekoala" />
-  <meta property="og:description" content="Secondary contact endpoint and newsletter preferences for Sekoala." />
-  <meta property="og:url" content="https://sekoala.com/form/contact-form/contact" />
+  <meta property="og:title" content="Contact Form | Sekoala" />
+  <meta property="og:description" content="Send a direct inquiry to Sekoala using the contact form." />
+  <meta property="og:url" content="https://www.sekoala.co.za/form/contact-form/contact" />
   <meta property="og:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
   <!-- 5. X (Twitter) Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Contact Confirmation & Support | Sekoala" />
-  <meta name="twitter:description" content="Secondary contact endpoint and newsletter preferences for Sekoala." />
+  <meta name="twitter:title" content="Contact Form | Sekoala" />
+  <meta name="twitter:description" content="Send a direct inquiry to Sekoala using the contact form." />
   <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
 
   <!-- 6. Favicons & Mobile App Icons -->
-  <link rel="icon" type="image/x-icon" href="https://www.sekoala.co.za/assets/images/favicon/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="https://www.sekoala.co.za/assets/images/favicon/favicon-32x32.png" />
-  <link rel="apple-touch-icon" href="https://www.sekoala.co.za/assets/images/favicon/apple-touch-icon.png" />
   <link rel="manifest" href="https://www.sekoala.co.za/manifest.json" />
   <meta name="theme-color" content="#0f172a" />
 
@@ -85,7 +83,7 @@
                                                    {
                                                        "@type":  "ListItem",
                                                        "position":  3,
-                                                       "name":  "Contact Confirmation \u0026 Support",
+                                                       "name":  "Contact Form",
                                                        "item":  "https://www.sekoala.co.za/form/contact-form/contact"
                                                    }
                                                ]
@@ -161,7 +159,7 @@
             </button>
             <div class="mega-panel" role="group" aria-label="Project menu">
   <div class="mega-panel-brand">
-    <img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala Bopape logo" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
+    <img src="https://www.sekoala.co.za/assets/images/img/sekoala%20(1).jpeg" alt="Sekoala working in a network server room" class="rounded-full" loading="lazy" decoding="async" />
     
     
   </div>
@@ -190,7 +188,7 @@
   <div class="mega-panel" role="group" aria-label="Certification menu">
     <div class="mega-panel-brand">
       
-<img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala logo" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
+<img src="https://www.sekoala.co.za/assets/images/img/sekoala%20(4).jpeg" alt="Portrait of Sekoala Daniel Bopape" class="rounded-full" loading="lazy" decoding="async" />
     </div>
     <div class="mega-panel-links">
       <a href="https://www.sekoala.co.za/certificates/index.html" class="mega-menu-link"><span class="mega-link-title">All Certifications</span><p class="mega-link-description">Browse the complete collection of IT and cybersecurity certifications.</p></a>
@@ -264,10 +262,11 @@
 
   <!-- Main Content -->
   <main class="flex-grow">
-    <section class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <h1 class="text-3xl font-extrabold text-white">Contact &amp; Subscription Preferences</h1>
-      <p class="mt-2 text-slate-400">Send a follow-up message or manage your security briefing subscription below.</p>
-      <form data-contact-form class="mt-8 glass-card rounded-2xl p-6 sm:p-8 space-y-5">
+    <section class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <header class="site-page-hero">
+        <h1 class="text-3xl font-extrabold text-white">Contact Form</h1>
+      </header>
+      <form id="contact-form" data-contact-form class="mt-8 glass-card rounded-2xl p-6 sm:p-8 space-y-5">
         <div>
           <label class="block text-sm font-medium text-slate-300">Full Name</label>
           <input type="text" required placeholder="Jane Doe" class="mt-1 w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white focus:outline-none focus:border-sky-400" />
@@ -292,13 +291,7 @@
         <button type="submit" class="w-full py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold transition"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>Send Secure Message</button>
         <p data-form-status class="hidden text-sm text-emerald-400 font-medium"></p>
       </form>
-      <div class="mt-8 glass-card rounded-2xl p-6 flex items-center justify-between">
-        <div>
-          <h2 class="text-base font-bold text-white">Newsletter Preferences</h2>
-          <p id="unsubscribe-msg" class="hidden text-xs text-amber-400 mt-1">You have been unsubscribed from future briefings.</p>
-        </div>
-        <button id="unsubscribe-btn" type="button" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-200">Unsubscribe</button>
-      </div>
+      <p class="mt-5 text-center text-sm text-slate-400">Prefer email? <a class="font-medium text-sky-400 hover:underline" href="mailto:sekoalabopape@gmail.com">sekoalabopape@gmail.com</a></p>
     </section>
 
   </main>
@@ -306,7 +299,7 @@
   <!-- Footer -->
   <footer class="bg-slate-900 border-t border-slate-800 mt-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <a href="https://www.sekoala.co.za/index.html" class="flex items-center gap-3 font-bold text-white">
             <img src="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" alt="Sekoala Bopape logo" class="h-10 w-10 rounded-full object-cover" data-theme-logo data-dark-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-light-mode.png" data-light-logo="https://www.sekoala.co.za/assets/images/logo/sekoala-logo-dark-mode.png" />
@@ -343,16 +336,15 @@
           <iframe class="mt-4 h-36 w-full rounded-lg border border-slate-700" src="https://maps.google.com/maps?q=1354%2F5%20Ramathope%2C%20Ga-Mothiba%2C%20Nobody%2C%20Polokwane%2C%200726&amp;output=embed" title="Map to Sekoala Bopape" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
 
-        <div>
-          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-envelope-open-text text-sky-400" aria-hidden="true"></i>Subscribe</span></h3>
-          <p class="mt-3 text-sm text-slate-400">Get lab write-ups and infrastructure notes.</p>
-          <form id="newsletter-form" class="mt-3 flex flex-col gap-2">
-            <input type="email" required placeholder="you@domain.com" class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-sky-400 focus:outline-none" />
-            <button type="submit" class="rounded-lg bg-sky-500 px-3 py-2 text-sm font-semibold text-slate-950 hover:bg-sky-400"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>SUBSCRIBE</button>
-          </form>
-          <p id="newsletter-status" class="mt-2 hidden text-xs text-sky-400"></p>
-        </div>
       </div>
+
+      <section class="mt-8 flex flex-col gap-4 border-t border-slate-800 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white">Subscribe</h3>
+          <p class="mt-2 text-sm text-slate-400">Get occasional updates about IT infrastructure, networking, and cybersecurity.</p>
+        </div>
+        <a href="https://www.sekoala.co.za/form/subscribe-form/index.html" class="inline-flex items-center justify-center rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>Subscribe</a>
+      </section>
 
       <section class="mt-10 flex flex-col gap-4 border-t border-slate-800 pt-8 sm:flex-row sm:items-center sm:justify-between">
         <h3 class="footer-heading text-sm font-semibold uppercase tracking-wider text-white"><span class="footer-heading-line" aria-hidden="true"></span><span class="flex items-center gap-2"><i class="fa-solid fa-share-nodes text-sky-400" aria-hidden="true"></i>Connect With Us</span></h3>
@@ -414,13 +406,11 @@
   <script defer src="https://www.sekoala.co.za/assets/js/back-to-top.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/accordion.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/carousel.js"></script>
-  <script defer src="https://www.sekoala.co.za/assets/js/contact-form.js"></script>
-  <script defer src="https://www.sekoala.co.za/assets/js/newsletter.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/parallax.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/search.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/toggle.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/typed.js"></script>
-  <script defer src="https://www.sekoala.co.za/assets/js/unsubscribe.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/contact-form.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/canvas.js"></script>
 </body>
 </html>

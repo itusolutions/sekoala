@@ -33,8 +33,17 @@
     background: #ffffff !important;
     box-shadow: none !important;
   }
-  .resume-sheet > .grid {
-    grid-template-columns: minmax(0, 1.7fr) minmax(14rem, 0.8fr) !important;
+  .resume-sheet > .resume-columns {
+    display: flex !important;
+    flex-direction: row !important;
+  }
+  .resume-main-column {
+    flex: 0 0 66.6667% !important;
+    width: 66.6667% !important;
+  }
+  .resume-sidebar {
+    flex: 0 0 33.3333% !important;
+    width: 33.3333% !important;
   }
   .resume-hero {
     border-bottom: 2px solid #0e7490 !important;

@@ -2,10 +2,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const target = document.getElementById("typed-role");
   if (!target) return;
   const phrases = [
-    "Network Infrastructure Engineer",
-    "Cybersecurity & SOC Analyst",
-    "Windows & Linux Systems Administrator",
-    "CompTIA & Cisco Certified Specialist"
+    "IT Professional & Web Developer",
+    "Networking & Systems Support",
+    "CompTIA & Cisco Certified",
+    "Responsive Web Development"
   ];
   let pIdx = 0, cIdx = 0, deleting = false;
   const tick = () => {
