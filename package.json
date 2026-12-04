@@ -1,7 +1,10 @@
 {
   "name": "sekoala-portfolio",
   "version": "1.0.0",
-  "description": "Sekoala IT Infrastructure, Networking & Cybersecurity Portfolio",
+  "private": true,
+  "description": "Static portfolio for Sekoala Daniel Bopape covering IT infrastructure, Cisco networking, Windows and Linux systems administration, CompTIA certifications, and cybersecurity labs.",
+  "homepage": "https://www.sekoala.co.za/",
+  "author": "Sekoala Daniel Bopape",
   "scripts": {
     "build:css": "npx @tailwindcss/cli -i ./assets/css/tailwind.css -o ./assets/css/output.css --minify"
   },

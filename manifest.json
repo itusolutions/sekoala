@@ -1,28 +1,16 @@
 {
   "name": "Sekoala IT & Cybersecurity Portfolio",
   "short_name": "Sekoala",
-  "description": "Network Engineering, Systems Administration, and Cybersecurity Operations Portfolio.",
-  "start_url": "https://www.sekoala.co.za/index.html",
+  "description": "IT infrastructure, Cisco networking, Windows and Linux systems administration, CompTIA certification, and cybersecurity project portfolio.",
+  "start_url": "/",
   "scope": "https://www.sekoala.co.za/",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "https://www.sekoala.co.za/assets/images/favicon/android-chrome-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "https://www.sekoala.co.za/assets/images/favicon/apple-touch-icon.png",
-      "sizes": "180x180",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "https://www.sekoala.co.za/assets/images/favicon/android-chrome-512x512.png",
-      "sizes": "512x512",
+      "src": "https://www.sekoala.co.za/assets/images/favicon/favicon-32x32.png",
+      "sizes": "32x32",
       "type": "image/png",
       "purpose": "any"
     }
