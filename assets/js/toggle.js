@@ -20,6 +20,9 @@ document.addEventListener("DOMContentLoaded", () => {
       "content",
       nextTheme === "dark" ? "#0f172a" : "#f8fafc"
     );
+    document.querySelectorAll(".form-theme-option").forEach((option) => {
+      option.setAttribute("aria-pressed", String(option.dataset.formTheme === nextTheme));
+    });
   };
 
   themeControl.className = "site-theme-controls";
@@ -30,6 +33,38 @@ document.addEventListener("DOMContentLoaded", () => {
   themeButton.append(themeIcon);
   themeControl.append(themeButton);
   if (headerRow) headerRow.insertBefore(themeControl, hamburger || null);
+
+  document.querySelectorAll("form.jotform-form, form#subscribe-form, form#unsubscribe-form").forEach((form) => {
+    const formPanel = form.matches(".jotform-form") ? form.querySelector(".form-all") : form;
+    if (!formPanel || formPanel.querySelector(".form-theme-control")) return;
+
+    const formThemeControl = document.createElement("div");
+    const formThemeLabel = document.createElement("span");
+    const formThemeOptions = document.createElement("div");
+
+    formThemeControl.className = "form-theme-control";
+    formThemeLabel.className = "form-theme-label";
+    formThemeLabel.textContent = "Form appearance";
+    formThemeOptions.className = "form-theme-options";
+    formThemeOptions.setAttribute("role", "group");
+    formThemeOptions.setAttribute("aria-label", "Form color theme");
+
+    ["light", "dark"].forEach((formTheme) => {
+      const option = document.createElement("button");
+      option.type = "button";
+      option.className = "form-theme-option";
+      option.dataset.formTheme = formTheme;
+      option.textContent = formTheme === "light" ? "Light" : "Dark";
+      option.addEventListener("click", () => {
+        localStorage.setItem("sekoala-theme", formTheme);
+        applyTheme(formTheme);
+      });
+      formThemeOptions.append(option);
+    });
+
+    formThemeControl.append(formThemeLabel, formThemeOptions);
+    formPanel.prepend(formThemeControl);
+  });
 
   themeButton.addEventListener("click", () => {
     const nextTheme = body.dataset.theme === "dark" ? "light" : "dark";
