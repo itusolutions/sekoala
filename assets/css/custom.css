@@ -1868,3 +1868,131 @@ body[data-theme="light"].palette-page main [class~="bg-sky-500"],
 body[data-theme="light"].palette-page main [class~="bg-cyan-600"] {
   color: #fff !important;
 }
+
+body[data-theme="light"] #subscribe-form,
+body[data-theme="light"] #unsubscribe-form {
+  border-color: #cbd5e1;
+  background-color: #fff;
+}
+
+body[data-theme="light"] #subscribe-form label,
+body[data-theme="light"] #unsubscribe-form label {
+  color: #334155;
+}
+
+body[data-theme="light"] #subscribe-form input:not([type="checkbox"]),
+body[data-theme="light"] #unsubscribe-form input:not([type="checkbox"]) {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+body[data-theme="dark"] .jotform-form .form-all {
+  background: #0f172a !important;
+  color: #f1f5f9 !important;
+  color-scheme: dark;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-label,
+body[data-theme="dark"] .jotform-form .form-all .form-sub-label,
+body[data-theme="dark"] .jotform-form .form-all .form-radio-item label,
+body[data-theme="dark"] .jotform-form .form-all .form-checkbox-item label,
+body[data-theme="dark"] .jotform-form .form-all .form-header,
+body[data-theme="dark"] .jotform-form .form-all .form-subHeader {
+  color: #f1f5f9 !important;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-textbox,
+body[data-theme="dark"] .jotform-form .form-all .form-textarea,
+body[data-theme="dark"] .jotform-form .form-all .form-dropdown {
+  border-color: #475569 !important;
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  color-scheme: dark;
+}
+
+body[data-theme="dark"] .jotform-form .form-all input::placeholder,
+body[data-theme="dark"] .jotform-form .form-all textarea::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-submit-button,
+body[data-theme="dark"] .jotform-form .form-all .form-pagebreak-next,
+body[data-theme="dark"] .jotform-form .form-all .form-pagebreak-back {
+  border-color: #a3e635 !important;
+  background: #a3e635 !important;
+  color: #0f172a !important;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-radio,
+body[data-theme="dark"] .jotform-form .form-all .form-checkbox {
+  accent-color: #a3e635;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-required {
+  color: #fca5a5 !important;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-line-active:not(:has(.form-header-group)):not(:has(.form-buttons-wrapper)) {
+  background-color: #1e293b !important;
+}
+
+body[data-theme="dark"] .jotform-form .form-all .form-line-error:not(:has(.form-header-group)):not(:has(.form-buttons-wrapper)) {
+  background-color: #451a1a !important;
+}
+
+body[data-theme="light"] .jotform-form .form-all {
+  background: #fff !important;
+  color: #0f172a !important;
+  color-scheme: light;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-label,
+body[data-theme="light"] .jotform-form .form-all .form-sub-label,
+body[data-theme="light"] .jotform-form .form-all .form-radio-item label,
+body[data-theme="light"] .jotform-form .form-all .form-checkbox-item label,
+body[data-theme="light"] .jotform-form .form-all .form-header,
+body[data-theme="light"] .jotform-form .form-all .form-subHeader {
+  color: #0f172a !important;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-textbox,
+body[data-theme="light"] .jotform-form .form-all .form-textarea,
+body[data-theme="light"] .jotform-form .form-all .form-dropdown {
+  border-color: #cbd5e1 !important;
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+  color-scheme: light;
+}
+
+body[data-theme="light"] .jotform-form .form-all input::placeholder,
+body[data-theme="light"] .jotform-form .form-all textarea::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-submit-button,
+body[data-theme="light"] .jotform-form .form-all .form-pagebreak-next,
+body[data-theme="light"] .jotform-form .form-all .form-pagebreak-back {
+  border-color: #0e7490 !important;
+  background: #0e7490 !important;
+  color: #fff !important;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-radio,
+body[data-theme="light"] .jotform-form .form-all .form-checkbox {
+  accent-color: #0e7490;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-required {
+  color: #b91c1c !important;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-line-active:not(:has(.form-header-group)):not(:has(.form-buttons-wrapper)) {
+  background-color: #e2e8f0 !important;
+}
+
+body[data-theme="light"] .jotform-form .form-all .form-line-error:not(:has(.form-header-group)):not(:has(.form-buttons-wrapper)) {
+  background-color: #fee2e2 !important;
+}
