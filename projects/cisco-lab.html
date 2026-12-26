@@ -35,7 +35,7 @@
   <meta property="og:title" content="Cisco Routing & Switching Lab | Sekoala" />
   <meta property="og:description" content="Multi-VLAN Cisco IOS topology using OSPF, EtherChannel, Rapid PVST+, and HSRP." />
   <meta property="og:url" content="https://www.sekoala.co.za/projects/cisco-lab.html" />
-  <meta property="og:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+  <meta property="og:image" content="https://www.sekoala.co.za/assets/images/img/sekoala%20(1).jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
@@ -43,7 +43,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cisco Routing & Switching Lab | Sekoala" />
   <meta name="twitter:description" content="Multi-VLAN Cisco IOS topology using OSPF, EtherChannel, Rapid PVST+, and HSRP." />
-  <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+  <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/img/sekoala%20(1).jpeg" />
 
   <!-- 6. Favicons & Mobile App Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="https://www.sekoala.co.za/assets/images/favicon/favicon-32x32.png" />
@@ -109,7 +109,7 @@
                                        "https://www.sekoala.co.za/resume/",
                                        "https://www.sekoala.co.za/certificates/",
                                        "https://www.sekoala.co.za/projects/",
-                                       "https://www.sekoala.co.za/form/contact-form/"
+                                       "https://www.sekoala.co.za/form/contact/"
                                    ]
                        },
                        {
@@ -137,6 +137,7 @@
     }
 
   </script>
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/spin.css" />
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white flex flex-col min-h-screen">
   <!-- Header & Navigation -->
@@ -207,7 +208,7 @@
           <a href="https://www.sekoala.co.za/resume/index.html" class="hover:text-sky-400 transition">Resume</a>
           <a href="https://tnse.co.za" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">TNSE Electrical</a>
           <a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">IT-U</a>
-          <a href="https://www.sekoala.co.za/form/contact-form/index.html" class="desktop-contact whitespace-nowrap shrink-0 px-4 py-2 rounded-lg font-semibold transition"><i class="fa-solid fa-paper-plane nav-link-icon" aria-hidden="true"></i>CONTACT</a>
+          <a href="https://www.sekoala.co.za/form/contact/index.html" class="desktop-contact whitespace-nowrap shrink-0 px-4 py-2 rounded-lg font-semibold transition"><i class="fa-solid fa-paper-plane nav-link-icon" aria-hidden="true"></i>CONTACT</a>
         </nav>
 
         <!-- Mobile Hamburger -->
@@ -253,7 +254,7 @@
   </div>
 </div>
       <a href="https://www.sekoala.co.za/resume/index.html" class="block py-2 text-slate-200 hover:text-sky-400">Resume</a>
-      <a href="https://www.sekoala.co.za/form/contact-form/index.html" class="block py-2 text-sky-400 font-semibold"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>CONTACT</a>
+      <a href="https://www.sekoala.co.za/form/contact/index.html" class="block py-2 text-sky-400 font-semibold"><i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>CONTACT</a>
             <a href="https://tnse.co.za" target="_blank" rel="noopener noreferrer" class="block py-2 text-slate-200 hover:text-sky-400">TNSE Electrical</a>
       
       <a href="https://www.it-u.co.za/" target="_blank" rel="noopener noreferrer" class="block py-2 text-slate-200 hover:text-sky-400">IT-U</a>
@@ -261,7 +262,7 @@
   </header>
 
 
-<main class="columns-only-content max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-24 sm:mt-32 lg:mt-36 mb-16 sm:mb-24">
+<main class="project-detail columns-only-content max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-24 sm:mt-32 lg:mt-36 mb-16 sm:mb-24">
     <article class="space-y-8 text-sm text-slate-700 dark:text-slate-300 relative">
 
       <!-- Back to Projects Link -->
@@ -291,7 +292,7 @@
         </header>
 
         <!-- Overview Section -->
-        <section class="space-y-3">
+        <section class="space-y-3 border-b border-slate-200 pb-6 dark:border-slate-700/60">
             <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-circle-info text-cyan-500"></i> Project Overview
             </h2>
@@ -301,19 +302,19 @@
         </section>
 
         <!-- Visual Source & Infrastructure Topology Preview -->
-        <section class="space-y-3">
+        <section class="project-visual-section space-y-3 border-b border-slate-200 pb-6 dark:border-slate-700/60">
             <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-diagram-project text-cyan-500"></i> Cisco Lab Topology &amp; Source Architecture
             </h2>
             
-            <div class="relative group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-900/90 shadow-lg">
+            <div class="relative group space-y-3">
                 <img 
                     src="https://picsum.photos/1200/600?network,cisco,switch" 
                     alt="Enterprise Cisco Multi-VLAN and OSPF Network Topology Diagram" 
                     class="w-full h-56 sm:h-72 object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-80"
                 />
 
-                <div class="p-4 border-t border-slate-200 dark:border-slate-800/80 bg-slate-900/95 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                     <div>
                         <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 backdrop-blur-md mb-1">
                             <i class="fa-solid fa-sitemap text-[10px]"></i> Core / Distribution Architecture
@@ -328,13 +329,12 @@
         </section>
 
         <!-- Technical Architecture & Specs -->
-        <section class="space-y-3">
+        <section class="space-y-3 border-b border-slate-200 pb-6 dark:border-slate-700/60">
             <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-layer-group text-cyan-500"></i> Core Network Architecture &amp; Implementation
             </h2>
-            <div class="column-layout flex flex-wrap gap-4">
-                <div class="relative p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2 overflow-hidden">
-                    <div class="absolute -right-6 -bottom-6 w-20 h-20 bg-cyan-500/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="columns-1 md:columns-2 gap-8">
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                         <i class="fa-solid fa-sitemap text-cyan-500"></i> VLAN Segmentation &amp; Trunking
                     </h3>
@@ -343,8 +343,7 @@
                     </p>
                 </div>
 
-                <div class="relative p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2 overflow-hidden">
-                    <div class="absolute -right-6 -bottom-6 w-20 h-20 bg-blue-500/10 rounded-full blur-xl pointer-events-none"></div>
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                         <i class="fa-solid fa-route text-cyan-500"></i> Inter-VLAN Routing &amp; L3 Switching
                     </h3>
@@ -353,8 +352,7 @@
                     </p>
                 </div>
 
-                <div class="relative p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2 overflow-hidden">
-                    <div class="absolute -right-6 -bottom-6 w-20 h-20 bg-teal-500/10 rounded-full blur-xl pointer-events-none"></div>
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                         <i class="fa-solid fa-diagram-project text-cyan-500"></i> OSPF Dynamic Routing
                     </h3>
@@ -363,8 +361,7 @@
                     </p>
                 </div>
 
-                <div class="relative p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2 overflow-hidden">
-                    <div class="absolute -right-6 -bottom-6 w-20 h-20 bg-emerald-500/10 rounded-full blur-xl pointer-events-none"></div>
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                         <i class="fa-solid fa-lock text-cyan-500"></i> Security Hardening &amp; NAT
                     </h3>
@@ -376,12 +373,12 @@
         </section>
 
         <!-- Professional Network Operations & Verification Protocols -->
-        <section class="space-y-3">
+        <section class="space-y-3 border-b border-slate-200 pb-6 dark:border-slate-700/60">
             <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-shield-halved text-cyan-500"></i> Infrastructure Operations &amp; Verification Protocols
             </h2>
-            <div class="column-layout flex flex-wrap gap-4">
-                <div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2">
+            <div class="columns-1 md:columns-2 gap-8">
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center">
                         <i class="fa-solid fa-wave-square text-cyan-500 mr-2"></i> Dynamic Adjacency Validation
                     </h3>
@@ -390,7 +387,7 @@
                     </p>
                 </div>
 
-                <div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2">
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center">
                         <i class="fa-solid fa-sliders text-cyan-500 mr-2"></i> Traffic Segmentation Auditing
                     </h3>
@@ -399,7 +396,7 @@
                     </p>
                 </div>
 
-                <div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-sm space-y-2">
+                <div class="break-inside-avoid space-y-2">
                     <h3 class="font-semibold text-slate-900 dark:text-white flex items-center">
                         <i class="fa-solid fa-user-shield text-cyan-500 mr-2"></i> Edge Access Safeguards
                     </h3>
@@ -411,24 +408,24 @@
         </section>
 
         <!-- Key Outcomes / Metrics -->
-        <section class="space-y-3">
+        <section class="space-y-3 border-b border-slate-200 pb-6 dark:border-slate-700/60">
             <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-chart-line text-cyan-500"></i> Key Outcomes &amp; Technical Highlights
             </h2>
-            <div class="column-layout flex flex-wrap gap-3 text-center">
-                <div class="p-4 bg-slate-100 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700/60 relative overflow-hidden">
+            <div class="columns-1 sm:columns-2 lg:columns-4 gap-6 text-center">
+                <div class="break-inside-avoid py-3">
                     <span class="block font-extrabold text-cyan-600 dark:text-cyan-400 text-xl">100%</span>
                     <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">VLAN Isolation</span>
                 </div>
-                <div class="p-4 bg-slate-100 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700/60 relative overflow-hidden">
+                <div class="break-inside-avoid py-3">
                     <span class="block font-extrabold text-cyan-600 dark:text-cyan-400 text-xl">OSPF</span>
                     <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Area 0 Convergence</span>
                 </div>
-                <div class="p-4 bg-slate-100 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700/60 relative overflow-hidden">
+                <div class="break-inside-avoid py-3">
                     <span class="block font-extrabold text-cyan-600 dark:text-cyan-400 text-xl">PAT / NAT</span>
                     <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Edge Gateway</span>
                 </div>
-                <div class="p-4 bg-slate-100 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700/60 relative overflow-hidden">
+                <div class="break-inside-avoid py-3">
                     <span class="block font-extrabold text-cyan-600 dark:text-cyan-400 text-xl">SSH v2</span>
                     <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Hardened Remote Access</span>
                 </div>
@@ -474,7 +471,7 @@
           <address class="mt-3 space-y-2 text-sm not-italic text-slate-400">
             <p>1354/5 Ramathope<br />Ga-Mothiba, Nobody<br />Polokwane, 0726</p>
             <p><a href="tel:+27711405870" class="hover:text-sky-400">+27 71 140 5870</a></p>
-            <p><a href="https://www.sekoala.co.za/form/contact-form/index.html" class="hover:text-sky-400"><i class="fa-solid fa-paper-plane mr-1" aria-hidden="true"></i>CONTACT</a></p>
+            <p><a href="https://www.sekoala.co.za/form/contact/index.html" class="hover:text-sky-400"><i class="fa-solid fa-paper-plane mr-1" aria-hidden="true"></i>CONTACT</a></p>
           </address>
           <iframe class="mt-4 h-36 w-full rounded-lg border border-slate-700" src="https://maps.google.com/maps?q=1354%2F5%20Ramathope%2C%20Ga-Mothiba%2C%20Nobody%2C%20Polokwane%2C%200726&amp;output=embed" title="Map to Sekoala Bopape" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
@@ -554,5 +551,6 @@
   <script defer src="https://www.sekoala.co.za/assets/js/typed.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/unsubscribe.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/canvas.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/scroll-animations.js"></script>
 </body>
 </html>

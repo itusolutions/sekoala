@@ -1,171 +1,191 @@
-@keyframes pulseGlow {
-  0%, 100% { opacity: 0.65; }
-  50% { opacity: 1; }
-}
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-up {
-  animation: fadeInUp 0.5s ease-out forwards;
-}
-
-.animate-pulse-glow {
-  animation: pulseGlow 3s infinite ease-in-out;
-}
-
-/* Scroll-direction animation system
-   Apply with: <div class="scroll-anim" data-anim="fade-up" data-delay="200">
-   Supported: fade-left, fade-right, fade-up, fade-down,
-   middle-in, middle-out
-*/
-.scroll-anim {
+/* Keep this legacy class available for pages that opt into it directly. */
+.fade-init {
   opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
-  transition: opacity 280ms ease, transform 280ms ease;
 }
 
-.scroll-anim.is-visible {
+.fade-init.from-left { transform: translateX(-60px); }
+.fade-init.from-right { transform: translateX(60px); }
+.fade-init.from-top { transform: translateY(-60px); }
+.fade-init.from-bottom { transform: translateY(60px); }
+.fade-init.middle-in { transform: scale(0.85); }
+.fade-init.middle-out { transform: scale(1.15); }
+
+.fade-init.is-visible {
   opacity: 1;
-  transform: translate3d(0, 0, 0) scale(1);
-  animation-duration: 720ms;
-  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-  animation-fill-mode: both;
-  animation-delay: var(--scroll-delay, 0ms);
+  visibility: visible;
+  transform: translate(0, 0) scale(1);
 }
 
-.scroll-anim.is-exiting {
+.scroll-reveal {
   opacity: 0;
-  pointer-events: none;
-  animation-duration: 560ms;
-  animation-timing-function: cubic-bezier(0.4, 0, 1, 1);
-  animation-fill-mode: both;
-  animation-delay: 0ms;
+  transition:
+    opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
-.scroll-anim[data-run="fade-left-in"].is-visible {
-  animation-name: scrollFadeLeftIn;
+.scroll-reveal[data-reveal="left"] { transform: translate3d(-44px, 0, 0); }
+.scroll-reveal[data-reveal="right"] { transform: translate3d(44px, 0, 0); }
+.scroll-reveal[data-reveal="top"] { transform: translate3d(0, -36px, 0); }
+.scroll-reveal[data-reveal="bottom"] { transform: translate3d(0, 36px, 0); }
+.scroll-reveal[data-reveal="middle-in"] { transform: scale(0.92); }
+.scroll-reveal[data-reveal="middle-out"] { transform: scale(1.08); }
+.scroll-reveal[data-reveal="roll-left"] {
+  transform: translate3d(-52px, 0, 0) rotate(-14deg) scale(0.94);
+}
+.scroll-reveal[data-reveal="roll-right"] {
+  transform: translate3d(52px, 0, 0) rotate(14deg) scale(0.94);
+}
+.scroll-reveal[data-reveal="spin-in"] {
+  transform: translate3d(-34px, 0, 0) rotateY(-80deg) scale(0.9);
+}
+.scroll-reveal[data-reveal="spin-out"] {
+  transform: translate3d(34px, 0, 0) rotateY(80deg) scale(0.9);
 }
 
-.scroll-anim[data-run="fade-left-out"].is-exiting {
-  animation-name: scrollFadeLeftOut;
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: none;
 }
 
-.scroll-anim[data-run="fade-right-in"].is-visible {
-  animation-name: scrollFadeRightIn;
+.material-symbols-outlined,
+.fa-solid,
+.fa-regular,
+.fa-brands,
+.fa,
+[data-icon] {
+  display: inline-block;
+  transform-origin: center;
+  transition: color 240ms ease, rotate 320ms ease, scale 320ms ease;
 }
 
-.scroll-anim[data-run="fade-right-out"].is-exiting {
-  animation-name: scrollFadeRightOut;
+.material-symbols-outlined:hover,
+.material-symbols-outlined:focus-visible,
+.fa-solid:hover,
+.fa-solid:focus-visible,
+.fa-regular:hover,
+.fa-regular:focus-visible,
+.fa-brands:hover,
+.fa-brands:focus-visible,
+.fa:hover,
+.fa:focus-visible,
+[data-icon]:hover,
+[data-icon]:focus-visible {
+  color: #f59e0b !important;
+  rotate: 14deg;
+  scale: 1.12;
 }
 
-.scroll-anim[data-run="fade-up-in"].is-visible {
-  animation-name: scrollFadeUpIn;
+.material-symbols-outlined:active,
+.fa-solid:active,
+.fa-regular:active,
+.fa-brands:active,
+.fa:active,
+[data-icon]:active {
+  color: #fb923c !important;
+  scale: 1.16;
+  rotate: 360deg;
+  transition: color 180ms ease, scale 180ms ease, rotate 420ms ease;
 }
 
-.scroll-anim[data-run="fade-up-out"].is-exiting {
-  animation-name: scrollFadeUpOut;
+.icon-click-spin {
+  color: #f59e0b !important;
+  animation: icon-spin-roll 620ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.scroll-anim[data-run="fade-down-in"].is-visible {
-  animation-name: scrollFadeDownIn;
+@keyframes icon-spin-roll {
+  0% { rotate: 0deg; scale: 1; }
+  45% { rotate: 200deg; scale: 1.2; }
+  100% { rotate: 360deg; scale: 1; }
 }
 
-.scroll-anim[data-run="fade-down-out"].is-exiting {
-  animation-name: scrollFadeDownOut;
+[data-chart-ready="true"] {
+  transition: stroke-dashoffset 1100ms cubic-bezier(0.16, 1, 0.3, 1);
+  stroke-dasharray: var(--chart-length, 1);
+  stroke-dashoffset: var(--chart-length, 1);
 }
 
-.scroll-anim[data-run="middle-in-in"].is-visible {
-  animation-name: scrollMiddleIn;
+[data-chart="donut"].is-visible [data-chart-ready="true"],
+[data-chart="line"].is-visible [data-chart-ready="true"] {
+  stroke-dashoffset: 0;
 }
 
-.scroll-anim[data-run="middle-out-in"].is-visible {
-  animation-name: scrollMiddleOutIn;
+[data-chart="donut"][data-chart-motion="in"] {
+  animation: donut-spin-in 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-.scroll-anim[data-run="middle-in-out"].is-exiting {
-  animation-name: scrollMiddleInOut;
+[data-chart="donut"][data-chart-motion="out"] {
+  animation: donut-spin-out 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
-.scroll-anim[data-run="middle-out-out"].is-exiting {
-  animation-name: scrollMiddleOut;
+[data-chart="donut"][data-chart-motion="in"] :is(.core-value-segment, .certification-ring-segment, .project-ring-segment) {
+  animation: donut-color-in 900ms ease-out both;
 }
 
-@keyframes scrollFadeLeftIn {
-  from { opacity: 0; transform: translate3d(-72px, 0, 0); }
-  to { opacity: 1; transform: translate3d(0, 0, 0); }
+[data-chart="donut"][data-chart-motion="out"] :is(.core-value-segment, .certification-ring-segment, .project-ring-segment) {
+  animation: donut-color-out 900ms ease-in both;
 }
 
-@keyframes scrollFadeLeftOut {
-  from { opacity: 1; transform: translate3d(0, 0, 0); }
-  to { opacity: 0; transform: translate3d(-72px, 0, 0); }
+@keyframes donut-spin-in {
+  from { transform: translate3d(-44px, 0, 0) rotate(-180deg) scale(0.78); }
+  to { transform: translate3d(0, 0, 0) rotate(0) scale(1); }
 }
 
-@keyframes scrollFadeRightIn {
-  from { opacity: 0; transform: translate3d(72px, 0, 0); }
-  to { opacity: 1; transform: translate3d(0, 0, 0); }
+@keyframes donut-spin-out {
+  from { transform: translate3d(0, 0, 0) rotate(0) scale(1); }
+  to { transform: translate3d(44px, 0, 0) rotate(180deg) scale(0.78); }
 }
 
-@keyframes scrollFadeRightOut {
-  from { opacity: 1; transform: translate3d(0, 0, 0); }
-  to { opacity: 0; transform: translate3d(72px, 0, 0); }
+@keyframes donut-color-in {
+  from { filter: hue-rotate(160deg) saturate(1.5); }
+  to { filter: hue-rotate(0deg) saturate(1); }
 }
 
-@keyframes scrollFadeUpIn {
-  from { opacity: 0; transform: translate3d(0, 72px, 0); }
-  to { opacity: 1; transform: translate3d(0, 0, 0); }
-}
-
-@keyframes scrollFadeUpOut {
-  from { opacity: 1; transform: translate3d(0, 0, 0); }
-  to { opacity: 0; transform: translate3d(0, 72px, 0); }
-}
-
-@keyframes scrollFadeDownIn {
-  from { opacity: 0; transform: translate3d(0, -72px, 0); }
-  to { opacity: 1; transform: translate3d(0, 0, 0); }
-}
-
-@keyframes scrollFadeDownOut {
-  from { opacity: 1; transform: translate3d(0, 0, 0); }
-  to { opacity: 0; transform: translate3d(0, -72px, 0); }
-}
-
-@keyframes scrollMiddleIn {
-  from { opacity: 0; transform: scale(0.72); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes scrollMiddleOutIn {
-  from { opacity: 0; transform: scale(1.28); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes scrollMiddleInOut {
-  from { opacity: 1; transform: scale(1); }
-  to { opacity: 0; transform: scale(0.72); }
-}
-
-@keyframes scrollMiddleOut {
-  from { opacity: 1; transform: scale(1); }
-  to { opacity: 0; transform: scale(1.28); }
+@keyframes donut-color-out {
+  from { filter: hue-rotate(0deg) saturate(1); }
+  to { filter: hue-rotate(160deg) saturate(1.5); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .scroll-anim,
-  .scroll-anim.is-visible,
-  .scroll-anim.is-exiting {
+  .fade-init,
+  .scroll-reveal,
+  [data-chart-ready="true"] {
     opacity: 1;
     transform: none;
     transition: none;
+    visibility: visible;
+    will-change: auto;
+  }
+
+  [data-chart-ready="true"] {
+    stroke-dashoffset: 0;
+  }
+
+  [data-chart="donut"] {
     animation: none !important;
+    transform: none !important;
+  }
+
+  [data-chart="donut"] :is(.core-value-segment, .certification-ring-segment, .project-ring-segment) {
+    animation: none !important;
+    filter: none !important;
+  }
+
+  .material-symbols-outlined,
+  .fa-solid,
+  .fa-regular,
+  .fa-brands,
+  .fa,
+  [data-icon] {
+    rotate: none;
+    scale: none;
+  }
+
+  .icon-click-spin {
+    animation: none;
   }
 }

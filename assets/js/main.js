@@ -64,6 +64,42 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const countCounters = document.querySelectorAll("[data-count-selector]");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  countCounters.forEach((counter) => {
+    const directory = counter.closest(".project-directory, .certification-directory");
+    const selector = counter.dataset.countSelector;
+    if (!directory || !selector) return;
+
+    const target = directory.querySelectorAll(selector).length;
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      counter.textContent = String(target);
+      return;
+    }
+
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+
+        const startTime = performance.now();
+        const duration = 1000;
+        const updateCount = (timestamp) => {
+          const progress = Math.min((timestamp - startTime) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          counter.textContent = String(Math.round(target * easedProgress));
+          if (progress < 1) requestAnimationFrame(updateCount);
+        };
+
+        counter.textContent = "0";
+        requestAnimationFrame(updateCount);
+      });
+    }, { threshold: 0.6 });
+
+    counterObserver.observe(counter);
+  });
+
   const main = document.querySelector("main");
   const pageTitle = main && main.querySelector("h1");
   if (pageTitle) {
@@ -87,7 +123,7 @@ document.addEventListener("DOMContentLoaded", () => {
   banner.setAttribute("aria-describedby", "cookie-consent-description");
   banner.innerHTML = `
     <h2 id="cookie-consent-title">Cookie preferences</h2>
-    <p id="cookie-consent-description">Necessary storage supports site features such as your display preference. Choose whether to allow all cookies or only necessary cookies. Read our <a href="https://www.sekoala.co.za/legal/cookie-policy/index.html">Cookie Policy</a>.</p>
+    <p id="cookie-consent-description">Necessary storage supports site features such as your display preference. Choose whether to allow all cookies or only necessary cookies. Read our <a href="/legal/cookie-policy/index.html">Cookie Policy</a>.</p>
     <div class="cookie-consent-actions">
       <button type="button" data-cookie-choice="all">Accept all</button>
       <button type="button" data-cookie-choice="essential">Only necessary</button>

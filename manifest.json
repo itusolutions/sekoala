@@ -2,7 +2,7 @@
   "name": "Sekoala IT & Cybersecurity Portfolio",
   "short_name": "Sekoala",
   "description": "IT infrastructure, Cisco networking, Windows and Linux systems administration, CompTIA certification, and cybersecurity project portfolio.",
-  "start_url": "/",
+  "start_url": "https://www.sekoala.co.za/",
   "scope": "https://www.sekoala.co.za/",
   "display": "standalone",
   "background_color": "#0f172a",

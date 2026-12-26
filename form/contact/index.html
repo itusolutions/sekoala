@@ -35,7 +35,7 @@
   <meta property="og:title" content="Contact | Sekoala" />
   <meta property="og:description" content="Contact Sekoala by phone, email, or social media, or find the location on the map." />
   <meta property="og:url" content="https://www.sekoala.co.za/form/contact/" />
-  <meta property="og:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+  <meta property="og:image" content="https://www.sekoala.co.za/assets/images/img/sekoala%20(1).jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
@@ -43,7 +43,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contact | Sekoala" />
   <meta name="twitter:description" content="Contact Sekoala by phone, email, or social media, or find the location on the map." />
-  <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/og-image.png" />
+  <meta name="twitter:image" content="https://www.sekoala.co.za/assets/images/img/sekoala%20(1).jpeg" />
 
   <!-- 6. Favicons & Mobile App Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="https://www.sekoala.co.za/assets/images/favicon/favicon-32x32.png" />
@@ -131,6 +131,7 @@
     }
 
   </script>
+  <link rel="stylesheet" href="https://www.sekoala.co.za/assets/css/spin.css" />
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white flex flex-col min-h-screen">
   <!-- Header & Navigation -->
@@ -261,34 +262,37 @@
         <h1 class="text-3xl font-extrabold text-white">Contact</h1>
         <p class="mt-2 text-slate-400">Reach out by phone, email, or social media, or find us on the map below.</p>
       </header>
-      <div class="mt-8 flex flex-col gap-8 md:flex-row md:gap-12">
-        <section class="flex-1 border-b border-slate-700 pb-8 md:border-b-0 md:border-r md:pb-0 md:pr-12" aria-labelledby="contact-details-heading">
+      <div class="contact-sections-grid col-span-full mt-8 grid w-full grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+        <section class="min-w-0 border-b border-slate-700 pb-8 md:col-start-1 md:row-start-1 md:border-b-0 md:border-r md:pb-0 md:pr-12" aria-labelledby="contact-details-heading">
           <h2 id="contact-details-heading" class="text-xl font-bold text-white">Address &amp; Contact</h2>
           <address class="mt-5 space-y-4 text-slate-300 not-italic">
             <p class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-sky-400" aria-hidden="true"></i><span>1354/5 Ramathope<br />Ga-Mothiba, Nobody<br />Polokwane, 0726</span></p>
             <p class="flex gap-3"><i class="fa-solid fa-phone mt-1 text-sky-400" aria-hidden="true"></i><a class="hover:text-sky-400" href="tel:+27711405870">+27 71 140 5870</a></p>
             <p class="flex gap-3"><i class="fa-solid fa-envelope mt-1 text-sky-400" aria-hidden="true"></i><a class="hover:text-sky-400" href="mailto:sekoalabopape@gmail.com">sekoalabopape@gmail.com</a></p>
           </address>
-          <a href="https://www.sekoala.co.za/form/contact/contact-form/" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-sky-500 px-5 py-3 font-semibold text-slate-950 transition hover:bg-sky-400"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Contact Form</a>
+          <a href="https://www.sekoala.co.za/contact/contact-form/" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-sky-500 px-5 py-3 font-semibold text-slate-950 transition hover:bg-sky-400"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Contact Form</a>
         </section>
 
-        <section class="flex-1" aria-labelledby="social-links-heading">
+        <section class="min-w-0 md:col-start-2 md:row-start-1" aria-labelledby="social-links-heading">
           <h2 id="social-links-heading" class="text-xl font-bold text-white">Connect on Social Media</h2>
-          <div class="mt-5 flex flex-wrap gap-3">
-            <a href="https://www.facebook.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-            <a href="https://www.instagram.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://x.com/sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-            <a href="https://www.linkedin.com/in/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-            <a href="https://www.youtube.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="inline-flex h-12 w-12 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <div class="mt-5 flex flex-row flex-nowrap gap-2 sm:gap-3">
+            <a href="https://www.facebook.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://x.com/sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/sekoalabopape/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@sekoalabopape" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-700 bg-slate-950 text-slate-300 transition hover:border-sky-400 hover:text-sky-400 sm:h-12 sm:w-12"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
           </div>
         </section>
       </div>
 
-      <section class="mt-8" aria-labelledby="location-map-heading">
+    </section>
+
+    <section class="contact-map-section w-full pb-16" aria-labelledby="location-map-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 id="location-map-heading" class="mb-4 text-xl font-bold text-white">Location</h2>
-        <iframe class="h-80 w-full rounded-2xl border border-slate-700 sm:h-96" width="100%" src="https://maps.google.com/maps?q=1354%2F5%20Ramathope%2C%20Ga-Mothiba%2C%20Nobody%2C%20Polokwane%2C%200726&amp;output=embed" title="Map to Sekoala Bopape" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-      </section>
+      </div>
+      <iframe class="col-span-full block h-80 w-full border-y border-slate-700 sm:h-96" width="100%" src="https://maps.google.com/maps?q=1354%2F5%20Ramathope%2C%20Ga-Mothiba%2C%20Nobody%2C%20Polokwane%2C%200726&amp;output=embed" title="Map to Sekoala Bopape" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </section>
 
   </main>
@@ -405,5 +409,9 @@
   <script defer src="https://www.sekoala.co.za/assets/js/toggle.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/typed.js"></script>
   <script defer src="https://www.sekoala.co.za/assets/js/canvas.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/contact-form.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/newsletter.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/scroll-animations.js"></script>
+  <script defer src="https://www.sekoala.co.za/assets/js/unsubscribe.js"></script>
 </body>
 </html>

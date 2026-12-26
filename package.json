@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Static portfolio for Sekoala Daniel Bopape covering IT infrastructure, Cisco networking, Windows and Linux systems administration, CompTIA certifications, and cybersecurity labs.",
-  "homepage": "https://www.sekoala.co.za/",
+  "homepage": "/",
   "author": "Sekoala Daniel Bopape",
   "scripts": {
     "build:css": "npx @tailwindcss/cli -i ./assets/css/tailwind.css -o ./assets/css/output.css --minify"
